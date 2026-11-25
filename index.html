@@ -8,10 +8,10 @@
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:22px;line-height:1.75;color:#22303a;background:#fffaf2;word-break:keep-all;line-break:strict;min-width:0}
+body{margin:0;font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;font-size:22px;line-height:1.75;color:#0f2a44;background:#f0f9ff;word-break:keep-all;line-break:strict;min-width:0}
 img{max-width:100%;height:auto;display:block}
-a{color:#b45309}
-h1,h2,h3,h4{line-height:1.35;word-break:keep-all;line-break:strict;min-width:0}
+a{color:#c2410c}
+h1,h2,h3,h4{line-height:1.35;word-break:keep-all;line-break:strict;min-width:0;color:#0f2a44}
 h1{font-size:52px;margin:0 0 20px}
 h2{font-size:40px;margin:0 0 18px}
 h3{font-size:28px;margin:0 0 12px}
@@ -21,99 +21,107 @@ li{font-size:22px;line-height:1.7}
 small{font-size:20px}
 .nw{white-space:nowrap}
 .wrap{max-width:1180px;margin:0 auto;padding:0 22px;min-width:0}
-.progress{position:fixed;top:0;left:0;height:6px;width:0;background:linear-gradient(90deg,#f59e0b,#ef4444,#7c3aed);z-index:120}
-.nav{position:sticky;top:0;z-index:110;background:rgba(255,250,242,.96);backdrop-filter:blur(8px);border-bottom:2px solid #fde68a}
+.progress{position:fixed;top:0;left:0;height:6px;width:0;background:linear-gradient(90deg,#0284c7,#f59e0b,#ea580c);z-index:120}
+.nav{position:sticky;top:0;z-index:110;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:2px solid #f59e0b}
 .nav-in{max-width:1180px;margin:0 auto;padding:12px 22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;min-width:0}
-.brand{font-size:24px;font-weight:900;color:#92400e;text-decoration:none}
+.brand{font-size:24px;font-weight:900;color:#0f2a44;text-decoration:none}
 .nav-links{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
-.nav-links a{font-size:20px;color:#334155;text-decoration:none;padding:8px 12px;border-radius:999px;border:1px solid #e2e8f0;background:#fff}
-.nav-links a:hover{background:#fef3c7;border-color:#f59e0b}
+.nav-links a{font-size:20px;color:#0f2a44;text-decoration:none;padding:8px 12px;border-radius:999px;border:1px solid #bae6fd;background:#fff}
+.nav-links a:hover{background:#e0f2fe;border-color:#0284c7}
 .nav-links a.cta-mini{font-size:20px;background:#c2410c !important;color:#fff !important;border-color:#c2410c !important;font-weight:800;padding:10px 18px}
 .nav-links a.cta-mini:hover{background:#9a3412 !important;color:#fff !important;border-color:#9a3412 !important}
-.hero{position:relative;min-height:720px;display:flex;align-items:flex-end;overflow:hidden;background:#1e293b}
-.hero-bg{position:absolute;inset:0;background:linear-gradient(160deg,#0b2545 0%,#1e4a7a 42%,#4a7fb5 72%,#a8c8e0 100%)}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,37,69,.25),rgba(11,37,69,.45) 62%,rgba(11,37,69,.72))}
-.hero-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:36px 28px 40px;color:#fff;width:100%;background:#0f172a;border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
-.eyebrow{font-size:22px;letter-spacing:4px;color:#fde68a;font-weight:700}
-.hero h1{color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.45)}
-.hero p.lead{font-size:26px;color:#fff7ed;max-width:860px}
+.hero{position:relative;min-height:720px;display:flex;align-items:flex-end;overflow:hidden;background:linear-gradient(180deg,#bae6fd 0%,#e0f2fe 45%,#ffffff 100%)}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(180deg,#bae6fd 0%,#e0f2fe 45%,#ffffff 100%);will-change:transform}
+.hero-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:72px 22px 56px;color:#0f2a44;width:100%}
+.eyebrow{font-size:22px;letter-spacing:4px;color:#ea580c;font-weight:700}
+.hero h1{color:#0f2a44}
+.hero p.lead{font-size:26px;color:#334155;max-width:860px}
+.hero-goal{font-size:22px;color:#92400e;font-weight:700;margin-top:18px}
+.hero-cap{font-size:20px;color:#475569;margin-top:10px}
 .hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
-.hero-tags span{font-size:20px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);padding:8px 14px;border-radius:999px}
+.hero-tags span{font-size:20px;background:#fff;border:1px solid #7dd3fc;color:#0f2a44;padding:8px 14px;border-radius:999px;font-weight:700}
 .btn-row{display:flex;flex-wrap:wrap;gap:14px}
 .btn{display:inline-block;font-size:22px;font-weight:800;text-decoration:none;padding:16px 28px;border-radius:999px;transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden}
 .btn-orange{background:linear-gradient(90deg,#f97316,#ef4444);color:#fff;box-shadow:0 10px 28px rgba(239,68,68,.35)}
 .btn-orange:hover{transform:translateY(-3px)}
 .btn-orange::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
 @keyframes shine{0%{left:-80%}55%{left:130%}100%{left:130%}}
-.btn-white{background:#fff;color:#92400e}
+.btn-white{background:#fff;color:#c2410c;border:2px solid #ea580c}
 .btn-white:hover{transform:translateY(-3px)}
-.marquee{background:#111827;color:#fde68a;overflow:hidden;padding:14px 0;border-top:3px solid #f59e0b;border-bottom:3px solid #f59e0b}
+.marquee{background:#0284c7;color:#fff;overflow:hidden;padding:14px 0;border-top:3px solid #f59e0b;border-bottom:3px solid #f59e0b}
 .marquee-track{display:flex;gap:48px;white-space:nowrap;animation:marq 28s linear infinite;font-size:22px;font-weight:700;width:max-content}
 @keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 section{padding:72px 0}
 .sec-alt{background:#fff}
-.sec-warm{background:linear-gradient(180deg,#fff7ed,#fff)}
-.kicker{font-size:20px;font-weight:800;letter-spacing:3px;color:#ea580c}
-.note{font-size:20px;color:#64748b;background:#f1f5f9;border-left:6px solid #f59e0b;padding:14px 16px;border-radius:10px}
+.sec-warm{background:linear-gradient(180deg,#e0f2fe,#ffffff)}
+.kicker{font-size:20px;font-weight:800;letter-spacing:3px;color:#0284c7}
+.note{font-size:20px;color:#334155;background:#e0f2fe;border-left:6px solid #0284c7;padding:14px 16px;border-radius:10px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;min-width:0}
+.grid2>*,.grid3>*,.grid4>*{min-width:0}
+.fig-wrap{min-width:0}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;min-width:0}
 .grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;min-width:0}
-.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:26px 28px 26px 26px;overflow-wrap:break-word;box-shadow:0 6px 22px rgba(15,23,42,.07);transition:transform .25s,box-shadow .25s;min-width:0}
+.card{background:#fff;border:1px solid #bae6fd;border-radius:18px;padding:26px 28px 26px 26px;overflow-wrap:break-word;box-shadow:0 6px 22px rgba(2,132,199,.10);transition:transform .25s,box-shadow .25s;min-width:0}
 .card:hover{transform:translateY(-8px);box-shadow:0 18px 36px rgba(234,88,12,.18)}
-.card h3{color:#92400e}
+.card h3{color:#0369a1}
 .num{font-size:38px;font-weight:900;color:#ea580c;line-height:1.15;white-space:nowrap}
 .num-label{font-size:22px;font-weight:700}
-.grad-text{background:linear-gradient(90deg,#ea580c,#db2777,#7c3aed,#ea580c);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradmove 6s linear infinite}
+.grad-text{background:linear-gradient(90deg,#0284c7,#ea580c,#f59e0b,#0284c7);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradmove 6s linear infinite}
 @keyframes gradmove{from{background-position:0% 0}to{background-position:300% 0}}
 figure{margin:0;min-width:0}
-figure img{border-radius:16px;box-shadow:0 10px 28px rgba(15,23,42,.16);cursor:zoom-in;transition:transform .3s}
-figure img:hover{transform:scale(1.02)}
-figcaption{font-size:20px;color:#64748b;margin-top:10px}
+figcaption{font-size:20px;color:#475569;margin-top:10px}
+.crop-img{height:260px;overflow:hidden;border-radius:16px;box-shadow:0 10px 28px rgba(2,132,199,.18);min-width:0}
+.crop-img img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .3s;transform:scale(var(--z,3));transform-origin:var(--ox,50%) var(--oy,50%)}
+.crop-img img:hover{transform:scale(calc(var(--z,3)*1.06))}
+.hero-visual{height:240px;margin-top:28px}
+.visual-panel{height:260px;border-radius:16px;background:linear-gradient(135deg,#bae6fd,#e0f2fe 45%,#fef3c7);border:2px solid #bae6fd;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;box-shadow:0 10px 28px rgba(2,132,199,.12);min-width:0}
+.visual-panel .vp-big{font-size:30px;font-weight:900;color:#0f2a44}
+.visual-panel .vp-small{font-size:22px;color:#0369a1;font-weight:700}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
 .reveal.on{opacity:1;transform:none}
 .floaty{animation:floaty 4s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 .badge{display:inline-block;font-size:20px;font-weight:800;background:#fef3c7;color:#92400e;padding:8px 14px;border-radius:999px}
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
-.tab{font-size:22px;padding:12px 20px;border-radius:999px;border:2px solid #cbd5e1;background:#fff;cursor:pointer;font-weight:700}
-.tab.active{background:#111827;color:#fff;border-color:#111827}
+.tab{font-size:22px;padding:12px 20px;border-radius:999px;border:2px solid #7dd3fc;background:#fff;color:#0f2a44;cursor:pointer;font-weight:700}
+.tab.active{background:#0284c7;color:#fff;border-color:#0284c7}
 .tab-panel{display:none}
 .tab-panel.active{display:block;animation:fadein .45s ease}
 @keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.temp-box{background:#0f172a;color:#fff;border-radius:20px;padding:28px}
-.temp-box h3{color:#fde68a}
-.temp-level{font-size:44px;font-weight:900;color:#fbbf24}
+.temp-box{background:#fff;color:#0f2a44;border:2px solid #bae6fd;border-radius:20px;padding:28px;box-shadow:0 10px 28px rgba(2,132,199,.12)}
+.temp-box h3{color:#0369a1}
+.temp-level{font-size:44px;font-weight:900;color:#ea580c}
 input[type="range"]{width:100%;accent-color:#f59e0b;height:36px}
 table{width:100%;border-collapse:collapse;background:#fff;font-size:22px}
-th,td{border:1px solid #e2e8f0;padding:14px;text-align:left;font-size:22px;vertical-align:top}
-th{background:#111827;color:#fff;font-size:22px}
-.matrix-card{border:2px solid #e2e8f0;border-radius:16px;padding:22px;background:#fff;min-width:0}
+th,td{border:1px solid #bae6fd;padding:14px;text-align:left;font-size:22px;vertical-align:top}
+th{background:#0284c7;color:#fff;font-size:22px}
+.matrix-card{border:2px solid #bae6fd;border-radius:16px;padding:22px;background:#fff;min-width:0}
 .matrix-card.hide{display:none}
-.coop{border-top:6px solid #ea580c}
+.coop{border-top:6px solid #f59e0b}
 .coop-card h3{font-size:26px}
 .coop-card .who{font-size:22px;font-weight:700;color:#0f766e}
-.form-box{background:#fff;border:2px solid #f59e0b;border-radius:20px;padding:30px;box-shadow:0 12px 32px rgba(234,88,12,.12)}
-label{display:block;font-size:22px;font-weight:700;margin:18px 0 8px}
-input[type="text"],input[type="tel"],select,textarea{width:100%;font-size:22px;padding:14px;border:2px solid #cbd5e1;border-radius:12px;background:#fff;min-width:0}
+.form-box{background:#fff;border:2px solid #0284c7;border-radius:20px;padding:30px;box-shadow:0 12px 32px rgba(2,132,199,.14)}
+label{display:block;font-size:22px;font-weight:700;margin:18px 0 8px;color:#0f2a44}
+input[type="text"],input[type="tel"],select,textarea{width:100%;font-size:22px;padding:14px;border:2px solid #7dd3fc;border-radius:12px;background:#fff;min-width:0;color:#0f2a44}
 textarea{min-height:140px}
 .checks{display:flex;flex-wrap:wrap;gap:12px}
-.checks label{font-size:22px;font-weight:500;margin:0;padding:10px 14px;border:1px solid #cbd5e1;border-radius:999px;background:#f8fafc;cursor:pointer}
+.checks label{font-size:22px;font-weight:500;margin:0;padding:10px 14px;border:1px solid #7dd3fc;border-radius:999px;background:#f0f9ff;cursor:pointer}
 .checks input{width:22px;height:22px}
 .submit{width:100%;font-size:24px;font-weight:800;background:linear-gradient(90deg,#f97316,#ef4444);color:#fff;border:0;padding:18px;border-radius:999px;cursor:pointer;margin-top:22px}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.gallery img{border-radius:12px;cursor:zoom-in;aspect-ratio:16/9;object-fit:cover;width:100%}
-.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:200;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery>div{overflow:hidden;border-radius:12px;aspect-ratio:16/9;min-width:0}.gallery img{border-radius:12px;cursor:zoom-in;object-fit:cover;width:100%;height:100%;transform:scale(var(--z,3));transform-origin:var(--ox,50%) var(--oy,50%)}
+.lightbox{position:fixed;inset:0;background:rgba(15,42,68,.92);z-index:200;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
 .lightbox.open{display:flex}
-.lightbox img{max-width:96vw;max-height:76vh;border-radius:12px}
+.lb-frame{width:min(96vw,1000px);height:70vh;overflow:hidden;border-radius:12px;flex:none}.lightbox img{width:100%;height:100%;object-fit:cover;transform:scale(3);transform-origin:78% 57%}
 .lightbox p{color:#fff;font-size:22px;text-align:center;margin-top:14px}
-.lb-btn{font-size:22px;padding:12px 20px;border-radius:999px;border:0;background:#fff;cursor:pointer;font-weight:700;margin:6px}
+.lb-btn{font-size:22px;padding:12px 20px;border-radius:999px;border:0;background:#fff;color:#0f2a44;cursor:pointer;font-weight:700;margin:6px}
 .fx-table-wrap{overflow-x:auto}
-.topbtn{position:fixed;right:18px;bottom:18px;z-index:130;background:#111827;color:#fff;border:0;border-radius:999px;padding:16px 20px;font-size:22px;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.25);display:none}
+.topbtn{position:fixed;right:18px;bottom:18px;z-index:130;background:#0284c7;color:#fff;border:0;border-radius:999px;padding:16px 20px;font-size:22px;cursor:pointer;box-shadow:0 10px 26px rgba(2,132,199,.35);display:none}
 .topbtn.show{display:block}
-footer{background:#111827;color:#e2e8f0;padding:48px 0 36px}
-footer p{font-size:22px;color:#e2e8f0}
-footer a{font-size:22px;color:#fde68a}
-.bubble{position:absolute;border-radius:50%;background:rgba(255,255,255,.22);animation:bubble 7s ease-in-out infinite}
+footer{background:#e0f2fe;color:#0f2a44;padding:48px 0 36px;border-top:3px solid #f59e0b}
+footer p{font-size:22px;color:#0f2a44}
+footer a{font-size:22px;color:#c2410c}
+.bubble{position:absolute;border-radius:50%;background:rgba(2,132,199,.16);animation:bubble 7s ease-in-out infinite}
 @keyframes bubble{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
 @media(max-width:760px){
 h1{font-size:36px}
@@ -126,14 +134,16 @@ h3{font-size:26px}
 .temp-level{font-size:36px}
 section{padding:52px 0}
 .btn{font-size:22px;padding:14px 22px}
+.crop-img,.visual-panel{height:220px}
 }
+
 </style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
 <nav class="nav">
 <div class="nav-in">
-<a class="brand" href="#top">氣凝膠保暖・招商專案</a>
+<a class="brand" href="#top">氣凝膠保暖・<wbr>招商專案</a>
 <div class="nav-links">
 <a href="#market">市場</a>
 <a href="#material">材料</a>
@@ -147,21 +157,22 @@ section{padding:52px 0}
 
 <header class="hero" id="top">
 <div class="hero-bg" id="heroBg"></div>
-<div class="hero-shade"></div>
 <span class="bubble" style="width:70px;height:70px;top:90px;right:12%"></span>
-<span class="bubble" style="width:36px;height:36px;top:200px;right:26%"></span>
+<span class="bubble" style="width:36px;height:36px;top:200px;right:26%;background:rgba(245,158,11,.30)"></span>
 <span class="bubble" style="width:48px;height:48px;top:150px;left:8%"></span>
 <div class="hero-in">
 <p class="eyebrow">創新材料 ／ 溫暖未來</p>
-<h1>讓溫暖，<span class="grad-text">更輕盈地抵達生活</span><br>新一代高效保暖材料解決方案</h1>
+<h1>讓溫暖，<span class="grad-text">更輕盈地抵達生活</span><br>新一代高效<br>保暖材料解決方案</h1>
 <p class="lead">藏暖於輕，成暖於微。氣凝膠保暖絨與保暖絮片，為服裝、戶外、家紡與鞋材帶來更輕、更薄、更持久的保暖選擇。</p>
 <div class="hero-tags"><span>服裝</span><span>戶外</span><span>家紡</span><span>鞋材</span><span>輕量</span><span>高效</span><span>耐久</span></div>
-<p class="lead"><span class="nw">WARMER PEOPLE</span> ・ <span class="nw">BRIGHTER TOMORROWS</span></p>
+<p class="lead"><span class="nw">WARMER PEOPLE</span> ・<wbr> <span class="nw">BRIGHTER TOMORROWS</span></p>
 <div class="btn-row">
 <a class="btn btn-orange" href="#coop">找我們合作，一起打市場 →</a>
 <a class="btn btn-white" href="#form">填寫合作洽談表單</a>
 </div>
-<p style="font-size:20px;color:#fde68a;margin-top:18px">目標很明確：找同業來代理、代工、加盟、經營，一起把這個品牌做大。</p>
+<p class="hero-goal">目標很明確：找同業來代理、代工、加盟、經營，一起把這個品牌做大。</p>
+<div class="crop-img hero-visual"><img src="images/slide-07.webp" style="--ox:78%;--oy:57%;--z:3" data-ox="78%" data-oy="57%" data-z="3" alt="蓬鬆保暖絨纖維特寫，僅取無字區域裁切呈現"></div>
+<p class="hero-cap">蓬鬆纖維特寫（點圖可放大）</p>
 </div>
 </header>
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>輕盈保暖</span><span>◆</span><span>氣凝膠保暖絨</span><span>◆</span><span>氣凝膠保暖絮片</span><span>◆</span><span>服裝</span><span>◆</span><span>戶外</span><span>◆</span><span>家紡</span><span>◆</span><span>鞋材</span><span>◆</span><span>代理</span><span>◆</span><span>代工</span><span>◆</span><span>加盟</span><span>◆</span><span>聯合研發</span><span>◆</span><span>輕盈保暖</span><span>◆</span><span>氣凝膠保暖絨</span><span>◆</span><span>氣凝膠保暖絮片</span><span>◆</span><span>服裝</span><span>◆</span><span>戶外</span><span>◆</span><span>家紡</span><span>◆</span><span>鞋材</span><span>◆</span><span>代理</span><span>◆</span><span>代工</span><span>◆</span><span>加盟</span><span>◆</span><span>聯合研發</span></div></div>
@@ -172,16 +183,16 @@ section{padding:52px 0}
 <h2>保暖，不是小眾需求<br>而是全球性的冬季剛需</h2>
 <div class="grid2">
 <div>
-<div class="grid3" style="grid-template-columns:1fr 1fr 1fr">
-<div class="card"><p class="num"><span class="count" data-count="18.4">0</span><span class="nw">億人</span></p><p class="num-label"><span class="nw">0°C</span>以下</p><p>約佔全球人口 <span class="nw">23%</span></p></div>
-<div class="card"><p class="num"><span class="count" data-count="6.6">0</span><span class="nw">億人</span></p><p class="num-label"><span class="nw">-10°C</span>以下</p><p>約佔全球人口 <span class="nw">8%</span></p></div>
-<div class="card"><p class="num"><span class="count" data-count="2.1">0</span><span class="nw">億人</span></p><p class="num-label"><span class="nw">-20°C</span>以下</p><p>約佔全球人口 <span class="nw">3%</span></p></div>
+<div class="grid3">
+<div class="card"><p class="num"><span class="count" data-count="18.4">0</span><span class="nw">億人</span></p><p class="num-label"><span class="nw">0°C</span>以下</p><p>約佔全球<br><span class="nw">人口 23%</span></p></div>
+<div class="card"><p class="num"><span class="count" data-count="6.6">0</span><span class="nw">億人</span></p><p class="num-label"><span class="nw">-10°C</span>以下</p><p>約佔全球<br><span class="nw">人口 8%</span></p></div>
+<div class="card"><p class="num"><span class="count" data-count="2.1">0</span><span class="nw">億人</span></p><p class="num-label"><span class="nw">-20°C</span>以下</p><p>約佔全球<br><span class="nw">人口 3%</span></p></div>
 </div>
 <p>流程很清楚：低溫暴露人口 → 消費能力 → 產品購買 → 品牌覆蓋 → 材料滲透 → 單件用量 → 年度銷量。</p>
 <p><strong>更大的市場，源於更真實的世界。</strong>人越多在寒冷裡生活，對真正好穿、好用、好賣的保暖產品需求就越大。這就是代理與加盟的機會所在。</p>
 <p class="note">提醒：以上人口數字屬於管理層估算，尚待核驗；不同低溫等級的人口數字不可相加。</p>
 </div>
-<figure><img src="images/slide-01.webp" alt="市場投影片：全球低溫人口與冬季剛需說明"><figcaption>原投影片第 1 張：市場與低溫人口。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">全球低溫人口</span><span class="vp-small">0°C以下約 18.4 億人</span></div>
 </div>
 </div>
 </section>
@@ -199,8 +210,8 @@ section{padding:52px 0}
 <div class="card"><p class="num"><span class="count" data-count="0.65">0</span><span class="nw">億人</span></p><h3>中亞</h3><p>區域專業防寒市場。區域型專業防寒需求，適合在地合作。</p></div>
 </div>
 <div class="grid2" style="margin-top:26px">
-<figure><img src="images/slide-02.webp" alt="區域投影片：六大低溫市場分布與機會說明"><figcaption>原投影片第 2 張：六大低溫市場。點圖可放大查看。</figcaption></figure>
-<div><p>對合作夥伴來說，重點不是一次吃下全世界，而是選一個你最熟的區域與客群切入：你有通路，我們給材料與產品方案；你有品牌，我們一起做差異化。</p><p class="note">提醒：以上區域數據屬於估算，尚待核驗。</p></div>
+<div class="visual-panel"><span class="vp-big">六大低溫市場</span><span class="vp-small">中國・<wbr>歐洲・<wbr>北美・<wbr>俄羅斯・<wbr>日韓・<wbr>中亞</span></div>
+<div><p>對合作夥伴來說，重點不是一次吃下全世界，而是選一個你最熟的區域<wbr>與客群切入：你有通路，我們給材料與產品方案；你有品牌，我們一起做差異化。</p><p class="note">提醒：以上區域數據屬於估算，尚待核驗。</p></div>
 </div>
 </div>
 </section>
@@ -215,7 +226,7 @@ section{padding:52px 0}
 <div class="card"><span class="badge">04</span><h3>場景化</h3><p>適配服裝、戶外、家紡與鞋材的不同需求。</p></div>
 </div>
 <p style="margin-top:22px"><strong>從更多材料到更高效率。</strong>未來的保暖競爭，更重視性能效率、產品適配與使用體驗。</p>
-<figure><img src="images/slide-03.webp" alt="趨勢投影片：輕量化高效化耐久化場景化四大方向"><figcaption>原投影片第 3 張：四大趨勢。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">四大方向</span><span class="vp-small">輕量化・<wbr>高效化・<wbr>耐久化・<wbr>場景化</span></div>
 </div>
 </section>
 <section id="pain" class="sec-alt">
@@ -225,12 +236,12 @@ section{padding:52px 0}
 <div class="grid4">
 <div class="card"><h3>保暖與重量</h3><p>增加填充量可能改善保暖，也可能使產品更厚重。</p></div>
 <div class="card"><h3>保暖與厚度</h3><p>服裝版型與鞋內空間，限制材料可佔據的厚度。</p></div>
-<div class="card"><h3>初始性能與長期使用</h3><p>壓縮與洗滌可能影響材料結構和熱阻表現。</p></div>
+<div class="card"><h3>初始性能與長期使用</h3><p>壓縮與洗滌可能影響<wbr>材料結構和熱阻表現。</p></div>
 <div class="card"><h3>材料性能與商業成本</h3><p>需兼顧加工穩定、品質、供應能力及總成本。</p></div>
 </div>
 <h3 style="margin-top:26px">如何更輕？如何更薄？如何更持久？</h3>
-<p><strong>真正的挑戰，是如何更有效率地暖。</strong>這正是氣凝膠保暖材料要解決的事，也是我們邀請同業一起做的事。</p>
-<figure><img src="images/slide-04.webp" alt="痛點投影片：傳統保暖四大挑戰說明"><figcaption>原投影片第 4 張：四大痛點。點圖可放大查看。</figcaption></figure>
+<p><strong>真正的挑戰，是如何更有效率地暖。</strong>這正是氣凝膠保暖材料<wbr>要解決的事，也是我們邀請同業一起做的事。</p>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-04.webp" style="--ox:50%;--oy:48%;--z:3" data-ox="50%" data-oy="48%" data-z="3" alt="白色保暖外套特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">保暖外套特寫（點圖可放大）</p></div>
 </div>
 </section>
 <section id="efficiency" class="sec-warm">
@@ -244,14 +255,14 @@ section{padding:52px 0}
 <div class="card"><h3>成本效率</h3><p>滿足目標所需總成本是多少？</p></div>
 </div>
 <div class="card" style="margin-top:22px"><h3>三大對比</h3><p>相同重量，比保暖；相同厚度，比效率；相同熱阻，比用量與成本。</p><p><strong>讓每一克材料，發揮更大的產品價值。</strong></p></div>
-<figure style="margin-top:22px"><img src="images/slide-05.webp" alt="效率投影片：重量厚度耐久成本四大效率與三大對比"><figcaption>原投影片第 5 張：重新定義效率。點圖可放大查看。</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-05.webp" style="--ox:50%;--oy:48%;--z:3" data-ox="50%" data-oy="48%" data-z="3" alt="多孔保暖材料特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">多孔材料特寫（點圖可放大）</p></div>
 </div>
 </section>
 
 <section id="material" class="sec-alt">
 <div class="wrap reveal">
 <p class="kicker">06 ｜ 氣凝膠材料</p>
-<h2>氣凝膠：藏在微觀結構裡的隔熱科技</h2>
+<h2>氣凝膠：藏在微觀結構裡<wbr>的隔熱科技</h2>
 <div class="grid2">
 <div>
 <div class="card"><h3>奈米多孔結構</h3><p>三維連通孔網，高孔隙率，阻隔熱傳遞。</p></div>
@@ -259,9 +270,9 @@ section{padding:52px 0}
 <div class="card"><h3>低導熱潛力</h3><p>有效抑制熱量傳遞，具備優異的隔熱潛力。</p></div>
 <p><strong>技術轉化路徑：</strong>微觀顆粒（氣凝膠前驅體）→ 多孔結構（三維奈米孔網）→ 柔性纖維／材料形態（輕質、保暖、可應用）。</p>
 <p><strong>從微觀孔隙，到宏觀溫暖。</strong></p>
-<p class="note">提醒：氣凝膠原料導熱係數不等於最終產品熱阻，最終表現仍需以成品結構與檢測為準。</p>
+<p class="note">提醒：氣凝膠原料導熱係數不等於<wbr>最終產品熱阻，最終表現仍需以成品結構與檢測為準。</p>
 </div>
-<figure><img src="images/slide-06.jpg" alt="氣凝膠材料投影片：奈米多孔結構與低導熱潛力說明"><figcaption>原投影片第 6 張：氣凝膠材料。點圖可放大查看。</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-06.jpg" style="--ox:85%;--oy:45%;--z:3.5" data-ox="85%" data-oy="45%" data-z="3.5" alt="氣凝膠球體特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">氣凝膠球體特寫（點圖可放大）</p></div>
 </div>
 </div>
 </section>
@@ -280,16 +291,16 @@ section{padding:52px 0}
 </div>
 <p style="margin-top:18px">適用：冬季外套、睡袋、棉被。</p>
 </div>
-<figure><img src="images/slide-07.webp" alt="保暖絨投影片：輕量填充蓬鬆結構柔性應用耐久保暖"><figcaption>原投影片第 7 張：氣凝膠保暖絨。點圖可放大查看。</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-07.webp" style="--ox:78%;--oy:57%;--z:3" data-ox="78%" data-oy="57%" data-z="3" alt="蓬鬆保暖絨纖維特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">蓬鬆纖維特寫（點圖可放大）</p></div>
 </div>
 </div>
 </section>
 <section id="sheet" class="sec-alt">
 <div class="wrap reveal">
 <p class="kicker">08 ｜ 保暖絮片</p>
-<h2>氣凝膠保暖絮片：讓溫暖成為可以設計的結構</h2>
+<h2>氣凝膠保暖絮片：讓溫暖成為<wbr>可以設計的結構</h2>
 <div class="grid2">
-<figure><img src="images/slide-08.webp" alt="保暖絮片投影片：五層結構與片材形態說明"><figcaption>原投影片第 8 張：氣凝膠保暖絮片。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">薄如一片</span><span class="vp-small">暖有多層</span></div>
 <div>
 <div class="grid4">
 <div class="card"><h3>輕薄結構</h3><p>薄如一片，暖有多層。</p></div>
@@ -301,11 +312,11 @@ section{padding:52px 0}
 <ul>
 <li>表層無紡布（親膚柔軟）</li>
 <li>氣凝膠保暖層（高效隔熱）</li>
-<li>聚酯纖維網絡：蓬鬆保暖・穩定支撐</li>
+<li>聚酯纖維網絡：蓬鬆保暖・<wbr>穩定支撐</li>
 <li>聚酯纖維支撐層（蓬鬆回彈）</li>
 <li>底層無紡布（穩定耐用）</li>
 </ul>
-<p>片材形態・輕盈柔軟・可裁切・多層複合。適用：保暖夾克、冬季鞋材、被芯夾層。</p>
+<p>片材形態・<wbr>輕盈柔軟・<wbr>可裁切・<wbr>多層複合。適用：保暖夾克、冬季鞋材、被芯夾層。</p>
 <p><strong>從保暖填充，到結構化隔熱。</strong></p>
 </div>
 </div>
@@ -314,34 +325,34 @@ section{padding:52px 0}
 <section id="chain" class="sec-warm">
 <div class="wrap reveal">
 <p class="kicker">09 ｜ 產業鏈</p>
-<h2>浙江金彩 × 湖州隆之源<br>協同創新，打通從材料到應用的完整鏈路</h2>
+<h2>浙江金彩 × 湖州隆之源<br>協同創新，打通從材料到<wbr>應用的完整鏈路</h2>
 <p><strong>從材料創新到溫暖生活。</strong></p>
 <div class="grid2">
 <div class="card"><h3>浙江金彩新材料有限公司</h3><p>功能材料工程端</p><p>「氣凝膠 → 氣凝膠功能母粒」</p><p>核心能力：原料篩選、材料工程處理、分散體系、載體匹配、母粒配方、加工穩定及紡絲接口。</p></div>
 <div class="card"><h3>湖州隆之源紡織科技有限公司</h3><p>功能纖維與保暖材料工程端</p><p>「功能母粒 → 功能短纖維 → 保暖絨／保暖絮片」</p><p>核心能力：熔融紡絲、短纖維設計、牽伸、卷曲、切斷、開鬆、混纖、三維結構與保暖性能優化。</p></div>
 </div>
 <p style="margin-top:20px"><strong>完整能力鏈路：</strong>材料能力 → 母粒能力 → 紡絲能力 → 短纖維能力 → 保暖結構能力 → 品牌產品應用能力。</p>
-<p>我們的目標，是盡可能把材料開發到品牌真正可以使用的產品形態。這也是代工與聯合研發合作的基礎。</p>
-<figure><img src="images/slide-09.jpg" alt="產業鏈投影片：浙江金彩與湖州隆之源協同創新鏈路"><figcaption>原投影片第 9 張：產業鏈。點圖可放大查看。</figcaption></figure>
+<p>我們的目標，是盡可能把材料開發到<wbr>品牌真正可以使用的產品形態。這也是代工與聯合研發合作<wbr>的基礎。</p>
+<div class="visual-panel"><span class="vp-big">氣凝膠保暖</span><span class="vp-small">輕盈・<wbr>高效・<wbr>耐久</span></div>
 </div>
 </section>
 <section id="tech" class="sec-alt">
 <div class="wrap reveal">
 <p class="kicker">10 ｜ 技術</p>
-<h2>從微觀氣凝膠<br>到可以應用的功能保暖材料</h2>
+<h2>從微觀氣凝膠<br>到可以應用的<wbr>功能保暖材料</h2>
 <div class="grid2">
 <div>
 <ol>
 <li>氣凝膠原材料（奈米多孔顆粒）</li>
 <li>氣凝膠功能母粒（分散與複合）</li>
 <li>功能聚酯短纖維（聚酯纖維束）</li>
-<li>保暖絨／保暖絮片（兩種產品形態）</li>
+<li>保暖絨／<wbr>保暖絮片（兩種產品形態）</li>
 <li>性能驗證（熱阻與耐久）</li>
 </ol>
 <p>關鍵在三件事：分散與加工穩定、複合纖維結構優化、終端保暖效率驗證。</p>
 <p><strong>技術的價值，不只是讓先進材料進入纖維，更是讓材料真正進入生活。</strong></p>
 </div>
-<figure><img src="images/slide-10.webp" alt="技術投影片：從氣凝膠原材料到功能保暖材料的五個步驟"><figcaption>原投影片第 10 張：技術路徑。點圖可放大查看。</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-10.webp" style="--ox:50%;--oy:30%;--z:3.5" data-ox="50%" data-oy="30%" data-z="3.5" alt="功能聚酯短纖維特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">短纖維特寫（點圖可放大）</p></div>
 </div>
 </div>
 </section>
@@ -353,18 +364,18 @@ section{padding:52px 0}
 <div class="card"><h3>輕量化價值</h3><p>更輕的產品，更好的穿著體驗。</p></div>
 <div class="card"><h3>產品設計價值</h3><p>更薄、更自由的版型與設計空間。</p></div>
 <div class="card"><h3>聯合研發價值</h3><p>一起開發專屬產品，做出差異化。</p></div>
-<div class="card"><h3>功能差異化價值</h3><p>用材料科技說出品牌不一樣的故事。</p></div>
+<div class="card"><h3>功能差異化價值</h3><p>用材料科技說出<wbr>品牌不一樣的故事。</p></div>
 <div class="card"><h3>多場景應用價值</h3><p>服裝、戶外、家紡、鞋材，一個平台多種應用。</p></div>
 <div class="card"><h3>供應鏈價值</h3><p>從材料到成品的完整鏈路，協同更順暢。</p></div>
 </div>
-<p style="margin-top:20px"><strong>我們提供的不只是一種材料，而是面向品牌產品開發的保暖解決方案。</strong></p>
-<figure><img src="images/slide-11.webp" alt="價值投影片：為品牌商創造的六大價值"><figcaption>原投影片第 11 張：六大價值。點圖可放大查看。</figcaption></figure>
+<p style="margin-top:20px"><strong>我們提供的不只是一種材料，而是面向品牌產品開發的<wbr>保暖解決方案。</strong></p>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-11.webp" style="--ox:50%;--oy:50%;--z:3.5" data-ox="50%" data-oy="50%" data-z="3.5" alt="氣凝膠微觀結構球體特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">微觀結構特寫（點圖可放大）</p></div>
 </div>
 </section>
 <section id="benchmark" class="sec-alt">
 <div class="wrap reveal">
 <p class="kicker">12 ｜ 對標</p>
-<h2>全球保暖材料技術<br>正在向多元化與高效化發展</h2>
+<h2>全球保暖材料技術<br>正在向多元化<wbr>與高效化發展</h2>
 <p>點下方按鈕，切換查看不同材料的定位。競爭不只是原料，而是技術、結構、性能與實際應用的綜合競爭。</p>
 <div class="tabs" role="tablist">
 <button class="tab active" data-bench="all">全部</button>
@@ -382,7 +393,7 @@ section{padding:52px 0}
 <tr data-row="aero"><td>氣凝膠複合保暖材料</td><td>高性能冬裝、戶外多場景產品</td><td>輕、薄、高效、耐久取向</td></tr>
 </table>
 </div>
-<figure style="margin-top:22px"><img src="images/slide-12.webp" alt="對標投影片：四類保暖材料的定位比較"><figcaption>原投影片第 12 張：對標。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">四類材料</span><span class="vp-small">羽絨・<wbr>聚酯・<wbr>合成・<wbr>氣凝膠複合</span></div>
 </div>
 </section>
 <section id="temp" class="sec-warm">
@@ -392,9 +403,9 @@ section{padding:52px 0}
 <p>拖動滑桿，或點選等級，查看對應的溫度區間與建議產品。以下為產品開發場景建議，不代表材料已獲得溫度適用認證。</p>
 <div class="temp-box">
 <p class="temp-level" id="tempLevel">LEVEL 01</p>
-<p id="tempRange" style="font-size:28px;font-weight:800;color:#fff">＋15°C 至 ＋5°C ｜ 輕度寒冷</p>
-<p id="tempUse" style="color:#e2e8f0">過渡季外套、輕薄夾克、日常保暖配件</p>
-<label for="tempSlider" style="color:#fde68a">溫度等級滑桿（1 至 5 級）</label>
+<p id="tempRange" style="font-size:28px;font-weight:800;color:#0f2a44">＋15°C 至 ＋5°C ｜ 輕度寒冷</p>
+<p id="tempUse" style="color:#334155">過渡季外套、輕薄夾克、日常保暖配件</p>
+<label for="tempSlider" style="color:#92400e">溫度等級滑桿（1 至 5 級）</label>
 <input type="range" id="tempSlider" min="1" max="5" step="1" value="1" aria-label="溫度等級滑桿">
 <div class="tabs">
 <button class="tab active" data-temp="1">LEVEL 01</button>
@@ -403,9 +414,9 @@ section{padding:52px 0}
 <button class="tab" data-temp="4">LEVEL 04</button>
 <button class="tab" data-temp="5">LEVEL 05</button>
 </div>
-<p class="note" style="background:#1e293b;color:#cbd5e1;border-color:#f59e0b">提醒：五級溫度為產品開發場景建議，不代表材料已獲得溫度適用認證；實際適用溫度需以成品檢測為準。</p>
+<p class="note" style="background:#e0f2fe;color:#334155;border-color:#0284c7">提醒：五級溫度為產品開發場景建議，不代表材料已獲得溫度適用認證；實際適用溫度需以成品檢測為準。</p>
 </div>
-<figure style="margin-top:22px"><img src="images/slide-13.webp" alt="五級溫度投影片：從輕度寒冷到極端低溫的五個等級"><figcaption>原投影片第 13 張：五級溫度應用。點圖可放大查看。</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-13.webp" style="--ox:50%;--oy:60%;--z:3.2" data-ox="50%" data-oy="60%" data-z="3.2" alt="藍色保暖外套特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">保暖外套特寫（點圖可放大）</p></div>
 </div>
 </section>
 
@@ -427,9 +438,9 @@ section{padding:52px 0}
 <div class="matrix-card" data-cat="home"><h3>冬季被芯</h3><p>保暖絨：主體填充</p><p>保暖絮片：複合夾層</p></div>
 <div class="matrix-card" data-cat="outdoor"><h3>戶外睡袋</h3><p>保暖絨：蓬鬆填充</p><p>保暖絮片：結構保暖層</p></div>
 <div class="matrix-card" data-cat="shoe"><h3>冬季鞋靴</h3><p>保暖絨：局部填充</p><p>保暖絮片：鞋面及內襯夾層</p></div>
-<div class="matrix-card" data-cat="cloth outdoor home shoe"><h3>一個材料技術平台</h3><p>發展適合不同產品的保暖解決方案。</p></div>
+<div class="matrix-card" data-cat="cloth outdoor home shoe"><h3>一個材料技術平台</h3><p>發展適合不同產品<wbr>的保暖解決方案。</p></div>
 </div>
-<figure style="margin-top:22px"><img src="images/slide-14.webp" alt="產品開發矩陣投影片：兩大材料形態連接多層級產品需求"><figcaption>原投影片第 14 張：產品開發矩陣。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">產品矩陣</span><span class="vp-small">兩大材料形態 × 五種產品</span></div>
 </div>
 </section>
 <section id="evidence" class="sec-warm">
@@ -445,7 +456,7 @@ section{padding:52px 0}
 <p style="margin-top:20px"><strong>關鍵指標：</strong>熱阻、面密度、厚度、壓縮回覆、洗滌耐久、結構均勻性。</p>
 <p><strong>讓材料價值，用真實數據說話。</strong></p>
 <p class="note">提醒：產品實測數據尚待檢測確認，本頁不提供未經檢測的具體數值；合作洽談時可再討論驗證方式與時程。</p>
-<figure><img src="images/slide-15.webp" alt="證據投影片：四種比較方式與六項關鍵指標"><figcaption>原投影片第 15 張：證據。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">真實數據</span><span class="vp-small">等重量・<wbr>等厚度・<wbr>等熱阻・<wbr>耐久</span></div>
 </div>
 </section>
 <section id="apply" class="sec-alt">
@@ -458,7 +469,7 @@ section{padding:52px 0}
 <div class="card"><h3>家紡</h3><p>冬季棉被、複合被芯</p></div>
 <div class="card"><h3>鞋材</h3><p>冬季鞋靴、保暖內襯</p></div>
 </div>
-<figure style="margin-top:22px"><img src="images/slide-16.webp" alt="產品應用投影片：服裝戶外家紡鞋材四大應用"><figcaption>原投影片第 16 張：產品應用。點圖可放大查看。</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-16.webp" style="--ox:50%;--oy:50%;--z:3" data-ox="50%" data-oy="50%" data-z="3" alt="氣凝膠微觀結構球體特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">微觀結構特寫（點圖可放大）</p></div>
 </div>
 </section>
 <section id="examples" class="sec-warm">
@@ -467,16 +478,16 @@ section{padding:52px 0}
 <h2>衣服、棉被、鞋子<br>三個範例，三種做法</h2>
 <div class="grid3">
 <div class="card">
-<figure><img src="images/slide-17.webp" alt="衣服範例投影片：保暖絨與保暖絮片在服裝中的應用"><figcaption>原投影片第 17 張：衣服範例</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-17.webp" style="--ox:50%;--oy:43%;--z:3.4" data-ox="50%" data-oy="43%" data-z="3.4" alt="白色保暖外套特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">白色外套特寫（點圖可放大）</p></div>
 <h3 style="margin-top:16px">衣服：輕盈保暖</h3>
 <p>讓冬季服裝擁有更多設計選擇。</p>
-<p>保暖絨：鬆散填充形式，應用於羽絨替代型外套與柔性填充冬裝。</p>
+<p>保暖絨：鬆散填充形式，應用於羽絨替代型外套<wbr>與柔性填充冬裝。</p>
 <p>保暖絮片：片狀保暖夾層形式，應用於保暖夾克、戶外外套及服裝夾層。</p>
 <p>服裝結構示意剖面：面料、保暖材料、裡料。</p>
 <p>開發目標：輕量、柔軟、熱阻、厚度、壓縮回覆、洗滌耐久。</p>
 </div>
 <div class="card">
-<figure><img src="images/slide-18.webp" alt="棉被範例投影片：保暖絨與保暖絮片在被芯中的應用"><figcaption>原投影片第 18 張：棉被範例</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-18.webp" style="--ox:52%;--oy:50%;--z:3.5" data-ox="52%" data-oy="50%" data-z="3.5" alt="冬季棉被特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">冬季棉被特寫（點圖可放大）</p></div>
 <h3 style="margin-top:16px">棉被：輕柔蓬鬆</h3>
 <p>為冬季睡眠提供更多保暖選擇。</p>
 <p>保暖絨：用於蓬鬆被芯主體填充。</p>
@@ -485,7 +496,7 @@ section{padding:52px 0}
 <p>關注指標：填充重量、蓬鬆度、厚度均勻性、熱阻、壓縮回覆、洗滌耐久。</p>
 </div>
 <div class="card">
-<figure><img src="images/slide-19.webp" alt="鞋子範例投影片：保暖絨與保暖絮片在鞋材中的應用"><figcaption>原投影片第 19 張：鞋子範例</figcaption></figure>
+<div class="fig-wrap"><div class="crop-img"><img src="images/slide-19.webp" style="--ox:50%;--oy:40%;--z:3.2" data-ox="50%" data-oy="40%" data-z="3.2" alt="冬季登山靴特寫，僅取無字區域裁切呈現"></div><p class="hero-cap">登山靴特寫（點圖可放大）</p></div>
 <h3 style="margin-top:16px">鞋子：穩定保暖</h3>
 <p>提供全天候的溫暖守護。</p>
 <p>保暖絨：輕盈保暖、蓬鬆回彈，用於鞋面、鞋舌與內襯填充。</p>
@@ -505,27 +516,27 @@ section{padding:52px 0}
 <div>
 <p><strong>氣凝膠原材料 → 功能母粒 → 功能聚酯短纖維 → 保暖絨／保暖絮片 → 服裝、家紡、戶外、鞋材四大應用。</strong></p>
 <p>核心能力與合作：材料工程、纖維工程、產品開發、品牌應用。</p>
-<p>不管你是品牌、工廠還是通路，都可以在這條鏈路上找到自己的位置。</p>
+<p>不管你是品牌、工廠還是通路，都可以在這條鏈路上<wbr>找到自己的位置。</p>
 </div>
-<figure><img src="images/slide-20.jpg" alt="從材料科技到溫暖生活投影片：完整鏈路與四大應用"><figcaption>原投影片第 20 張：從材料科技到溫暖生活。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">從材料到生活</span><span class="vp-small">服裝・<wbr>家紡・<wbr>戶外・<wbr>鞋材</span></div>
 </div>
 </div>
 </section>
 <section id="dev" class="sec-warm">
 <div class="wrap reveal">
 <p class="kicker">21 ｜ 共同開發</p>
-<h2>從材料選擇<br>到共同開發下一代保暖產品</h2>
+<h2>從材料選擇<br>到共同開發<wbr>下一代保暖產品</h2>
 <p><strong>協同創新，共創保暖新產品。</strong></p>
 <div class="grid3">
 <div class="card"><span class="badge">第 1 階段</span><h3>需求確認</h3><p>先談你要做什麼產品、賣給誰、在哪裡賣。</p></div>
 <div class="card"><span class="badge">第 2 階段</span><h3>材料選型</h3><p>選保暖絨還是保暖絮片，或兩者搭配。</p></div>
 <div class="card"><span class="badge">第 3 階段</span><h3>試樣開發</h3><p>做樣品，實際穿穿看、用用看。</p></div>
-<div class="card"><span class="badge">第 4 階段</span><h3>性能驗證</h3><p>以檢測與試用確認熱阻與耐久表現。</p></div>
+<div class="card"><span class="badge">第 4 階段</span><h3>性能驗證</h3><p>以檢測與試用確認<wbr>熱阻與耐久表現。</p></div>
 <div class="card"><span class="badge">第 5 階段</span><h3>終端應用</h3><p>量產上市，一起推向市場。</p></div>
 <div class="card"><h3>合作模式</h3><p>聯合研發、產品試樣、性能驗證、規格定製、長期材料合作。</p></div>
 </div>
 <p style="margin-top:20px"><strong>讓每一次材料創新，都有機會成為真實的產品價值。</strong></p>
-<figure><img src="images/slide-21.jpg" alt="共同開發投影片：五個階段與合作模式"><figcaption>原投影片第 21 張：共同開發。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">共同開發</span><span class="vp-small">五個階段，一起做產品</span></div>
 </div>
 </section>
 <section id="closing" class="sec-alt">
@@ -534,12 +545,12 @@ section{padding:52px 0}
 <h2>從材料創新<br>到更溫暖的生活體驗</h2>
 <div class="grid2">
 <div>
-<p>以材料科技為起點，以產品應用為方向，以真實驗證為基礎，共同探索下一代保暖材料的更多可能。</p>
+<p>以材料科技為起點，以產品應用為方向，以真實驗證為基礎，共同探索下一代保暖材料<wbr>的更多可能。</p>
 <p>合作方向：材料合作、應用開發、產品共創、市場拓展。</p>
 <div class="btn-row"><a class="btn btn-orange" href="#coop">我要加入，一起打市場 →</a></div>
 <p class="note">提醒：本頁為品牌商技術溝通資料，屬於原理說明，非特定成品性能承諾；成品表現以實際檢測與試樣為準。</p>
 </div>
-<figure><img src="images/slide-22.jpg" alt="封底投影片：從材料創新到更溫暖的生活體驗"><figcaption>原投影片第 22 張：封底。點圖可放大查看。</figcaption></figure>
+<div class="visual-panel"><span class="vp-big">更溫暖的生活</span><span class="vp-small">材料合作・<wbr>應用開發・<wbr>產品共創</span></div>
 </div>
 </div>
 </section>
@@ -550,11 +561,11 @@ section{padding:52px 0}
 <h2>五種合作方式<br>總有一種適合你</h2>
 <p>不管你是品牌、工廠、通路還是創業者，都歡迎來談。先選一種，填表單告訴我們你是誰、想做什麼，我們再一起討論下一步。</p>
 <div class="grid3">
-<div class="card coop coop-card"><h3>品牌代理</h3><p class="who">適合誰：有通路、有客戶、有品牌操作經驗的團隊</p><p><strong>提供什麼：</strong>材料與產品方案、應用說明、試樣支持、市場資料。</p><p><strong>下一步：</strong>填表單註明「品牌代理」與想做的區域、產品，我們約時間討論代理範圍與合作條件。</p></div>
+<div class="card coop coop-card"><h3>品牌代理</h3><p class="who">適合誰：有通路、有客戶、有品牌操作經驗的團隊</p><p><strong>提供什麼：</strong>材料與產品方案、應用說明、試樣支持、市場資料。</p><p><strong>下一步：</strong>填表單註明「品牌代理」與想做的區域、產品，我們約時間討論<wbr>代理範圍與合作條件。</p></div>
 <div class="card coop coop-card"><h3>代工生產</h3><p class="who">適合誰：有服裝、家紡、鞋材或戶外產品生產能力的工廠</p><p><strong>提供什麼：</strong>保暖絨與保暖絮片材料、結構建議、試樣與工藝討論。</p><p><strong>下一步：</strong>填表單註明「代工生產」與產能、擅長品類，我們討論試樣與量產流程。</p></div>
 <div class="card coop coop-card"><h3>加盟經營</h3><p class="who">適合誰：想開店、做品牌、做區域市場的經營者</p><p><strong>提供什麼：</strong>產品組合建議、應用場景說明、品牌與市場資料。</p><p><strong>下一步：</strong>填表單註明「加盟經營」與想做的城市、店型，我們討論經營模式與起步方案。</p></div>
-<div class="card coop coop-card"><h3>聯合研發</h3><p class="who">適合誰：有產品想法、想做出差異化新品的品牌與設計團隊</p><p><strong>提供什麼：</strong>五階段共同開發流程，從需求確認、材料選型、試樣開發、性能驗證到終端應用。</p><p><strong>下一步：</strong>填表單註明「聯合研發」與產品構想，我們約時間討論研發方向與時程。</p></div>
-<div class="card coop coop-card"><h3>長期材料合作</h3><p class="who">適合誰：有穩定出貨需求、想建立長期供應關係的品牌與製造商</p><p><strong>提供什麼：</strong>穩定材料供應討論、規格定製、長期合作規劃。</p><p><strong>下一步：</strong>填表單註明「長期材料合作」與預估用量、產品線，我們討論供應與合作條件。</p></div>
+<div class="card coop coop-card"><h3>聯合研發</h3><p class="who">適合誰：有產品想法、想做出差異化新品<wbr>的品牌與設計團隊</p><p><strong>提供什麼：</strong>五階段共同開發流程，從需求確認、材料選型、試樣開發、性能驗證到終端應用。</p><p><strong>下一步：</strong>填表單註明「聯合研發」與產品構想，我們約時間討論研發方向與時程。</p></div>
+<div class="card coop coop-card"><h3>長期材料合作</h3><p class="who">適合誰：有穩定出貨需求、想建立長期供應關係<wbr>的品牌與製造商</p><p><strong>提供什麼：</strong>穩定材料供應討論、規格定製、長期合作規劃。</p><p><strong>下一步：</strong>填表單註明「長期材料合作」與預估用量、產品線，我們討論供應與合作條件。</p></div>
 <div class="card coop"><h3>不確定選哪一種？</h3><p>沒關係。直接填表單，在訊息欄寫下你的情況，我們幫你對照最適合的合作方式，再回覆你。</p><p><strong>下一步：</strong>往下填寫合作洽談表單。</p></div>
 </div>
 </div>
@@ -599,33 +610,16 @@ section{padding:52px 0}
 </section>
 <section id="gallery" class="sec-warm">
 <div class="wrap reveal">
-<p class="kicker">投影片總覽</p>
-<h2>23 張投影片<br>全部都在這裡，點圖可放大</h2>
-<p>下方為本次品牌資料的 23 張投影片總覽，點任一張即可開啟燈箱放大查看，也可用上一張、下一張切換。</p>
+<p class="kicker">無字插圖精選</p>
+<h2>圖片精選<br>點圖可放大</h2>
+<p>下方圖片只取原圖<wbr>無字區域裁切呈現，圖片裡不帶任何文字；全部文案都以本頁繁體字說明。</p>
 <div class="gallery">
-<img src="images/slide-00.webp" alt="投影片第 0 張：封面，讓溫暖更輕盈地抵達生活" data-cap="第 0 張：封面">
-<img src="images/slide-01.webp" alt="投影片第 1 張：市場，全球低溫人口與冬季剛需" data-cap="第 1 張：市場">
-<img src="images/slide-02.webp" alt="投影片第 2 張：區域，六大低溫市場" data-cap="第 2 張：區域">
-<img src="images/slide-03.webp" alt="投影片第 3 張：趨勢，四大方向" data-cap="第 3 張：趨勢">
-<img src="images/slide-04.webp" alt="投影片第 4 張：痛點，傳統保暖四大挑戰" data-cap="第 4 張：痛點">
-<img src="images/slide-05.webp" alt="投影片第 5 張：效率，重新定義效率" data-cap="第 5 張：效率">
-<img src="images/slide-06.jpg" alt="投影片第 6 張：氣凝膠材料，微觀結構隔熱科技" data-cap="第 6 張：氣凝膠材料">
-<img src="images/slide-07.webp" alt="投影片第 7 張：保暖絨，輕盈而蓬鬆" data-cap="第 7 張：保暖絨">
-<img src="images/slide-08.webp" alt="投影片第 8 張：保暖絮片，可以設計的結構" data-cap="第 8 張：保暖絮片">
-<img src="images/slide-09.jpg" alt="投影片第 9 張：產業鏈，浙江金彩與湖州隆之源" data-cap="第 9 張：產業鏈">
-<img src="images/slide-10.webp" alt="投影片第 10 張：技術，從微觀到應用" data-cap="第 10 張：技術">
-<img src="images/slide-11.webp" alt="投影片第 11 張：價值，為品牌商創造六大價值" data-cap="第 11 張：價值">
-<img src="images/slide-12.webp" alt="投影片第 12 張：對標，四類保暖材料比較" data-cap="第 12 張：對標">
-<img src="images/slide-13.webp" alt="投影片第 13 張：五級溫度應用" data-cap="第 13 張：五級溫度應用">
-<img src="images/slide-14.webp" alt="投影片第 14 張：產品開發矩陣" data-cap="第 14 張：產品開發矩陣">
-<img src="images/slide-15.webp" alt="投影片第 15 張：證據，真實數據驗證" data-cap="第 15 張：證據">
-<img src="images/slide-16.webp" alt="投影片第 16 張：產品應用，四大應用" data-cap="第 16 張：產品應用">
-<img src="images/slide-17.webp" alt="投影片第 17 張：衣服範例" data-cap="第 17 張：衣服範例">
-<img src="images/slide-18.webp" alt="投影片第 18 張：棉被範例" data-cap="第 18 張：棉被範例">
-<img src="images/slide-19.webp" alt="投影片第 19 張：鞋子範例" data-cap="第 19 張：鞋子範例">
-<img src="images/slide-20.jpg" alt="投影片第 20 張：從材料科技到溫暖生活" data-cap="第 20 張：從材料科技到溫暖生活">
-<img src="images/slide-21.jpg" alt="投影片第 21 張：共同開發，五個階段" data-cap="第 21 張：共同開發">
-<img src="images/slide-22.jpg" alt="投影片第 22 張：封底，從材料創新到更溫暖的生活" data-cap="第 22 張：封底">
+<div><img src="images/slide-07.webp" style="--ox:78%;--oy:57%;--z:3" data-ox="78%" data-oy="57%" data-z="3" alt="蓬鬆保暖絨纖維特寫" data-cap="蓬鬆纖維特寫"></div>
+<div><img src="images/slide-17.webp" style="--ox:50%;--oy:43%;--z:3.4" data-ox="50%" data-oy="43%" data-z="3.4" alt="白色保暖外套特寫" data-cap="白色外套特寫"></div>
+<div><img src="images/slide-18.webp" style="--ox:52%;--oy:50%;--z:3.5" data-ox="52%" data-oy="50%" data-z="3.5" alt="冬季棉被特寫" data-cap="冬季棉被特寫"></div>
+<div><img src="images/slide-19.webp" style="--ox:50%;--oy:40%;--z:3.2" data-ox="50%" data-oy="40%" data-z="3.2" alt="冬季登山靴特寫" data-cap="登山靴特寫"></div>
+<div><img src="images/slide-06.jpg" style="--ox:85%;--oy:45%;--z:3.5" data-ox="85%" data-oy="45%" data-z="3.5" alt="氣凝膠球體特寫" data-cap="氣凝膠球體特寫"></div>
+<div><img src="images/slide-05.webp" style="--ox:50%;--oy:48%;--z:3" data-ox="50%" data-oy="48%" data-z="3" alt="多孔保暖材料特寫" data-cap="多孔材料特寫"></div>
 </div>
 </div>
 </section>
@@ -669,12 +663,12 @@ section{padding:52px 0}
 <p>出品人 大樹教練</p>
 <p>友善連結 <a href="https://event.bymyway.com/curated/go/">榮樹下</a></p>
 <p>顧問師天團</p>
-<p style="font-size:20px;color:#94a3b8">本頁內容依 23 張品牌投影片轉為繁體整理，人口與區域數字屬於估算，尚待核驗；五級溫度為開發場景建議；產品實測數據尚待檢測確認；本頁為原理說明，非特定成品性能承諾。</p>
+<p style="font-size:20px;color:#475569">本頁內容依 23 張品牌投影片轉為繁體整理，圖片全部只取原圖無字區域裁切呈現，不帶原圖文字；人口與區域數字屬於估算，尚待核驗；五級溫度為開發場景建議；產品實測數據尚待檢測確認；本頁為原理說明，非特定成品性能承諾。</p>
 </div>
 </footer>
 <div class="lightbox" id="lightbox" role="dialog" aria-label="圖片放大燈箱">
-<img id="lbImg" src="images/slide-00.webp" alt="放大圖片">
-<p id="lbCap">第 0 張：封面</p>
+<div class="lb-frame"><img id="lbImg" src="images/slide-07.webp" style="transform:scale(3);transform-origin:78% 57%" alt="放大圖片"></div>
+<p id="lbCap">蓬鬆纖維特寫</p>
 <div>
 <button class="lb-btn" id="lbPrev">上一張</button>
 <button class="lb-btn" id="lbNext">下一張</button>
@@ -748,13 +742,16 @@ var gal=Array.prototype.slice.call(document.querySelectorAll(".gallery img"));
 var secImgs=Array.prototype.slice.call(document.querySelectorAll("figure img"));
 var allImgs=gal.slice();
 var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap"),cur=0;
-function openLb(i,src,cap,alt){cur=i;lbImg.src=src;lbImg.alt=alt||cap;lbCap.textContent=cap;lb.classList.add("open");}
-gal.forEach(function(im,i){im.addEventListener("click",function(){openLb(i,im.src,im.getAttribute("data-cap"),im.alt);});});
-secImgs.forEach(function(im){im.addEventListener("click",function(){openLb(0,im.src,im.alt,im.alt);});});
+function openLb(i,src,cap,alt,ox,oy,z){cur=i;lbImg.src=src;lbImg.alt=alt||cap;lbCap.textContent=cap;lbImg.style.objectFit="cover";lbImg.style.transform="scale("+(z||3)+")";lbImg.style.transformOrigin=(ox||"50%")+" "+(oy||"50%");lb.classList.add("open");}
+gal.forEach(function(im,i){im.addEventListener("click",function(){openLb(i,im.src,im.getAttribute("data-cap"),im.alt,im.getAttribute("data-ox"),im.getAttribute("data-oy"),im.getAttribute("data-z"));});});
+secImgs.forEach(function(im){im.addEventListener("click",function(){openLb(0,im.src,im.alt,im.alt,im.getAttribute("data-ox"),im.getAttribute("data-oy"),im.getAttribute("data-z"));});});
 document.getElementById("lbClose").addEventListener("click",function(){lb.classList.remove("open");});
 lb.addEventListener("click",function(e){if(e.target===lb)lb.classList.remove("open");});
-document.getElementById("lbPrev").addEventListener("click",function(){cur=(cur+gal.length-1)%gal.length;var im=gal[cur];openLb(cur,im.src,im.getAttribute("data-cap"),im.alt);});
-document.getElementById("lbNext").addEventListener("click",function(){cur=(cur+1)%gal.length;var im=gal[cur];openLb(cur,im.src,im.getAttribute("data-cap"),im.alt);});
+document.getElementById("lbPrev").addEventListener("click",function(){cur=(cur+gal.length-1)%gal.length;var im=gal[cur];openLb(cur,im.src,im.getAttribute("data-cap"),im.alt,im.getAttribute("data-ox"),im.getAttribute("data-oy"),im.getAttribute("data-z"));});
+document.getElementById("lbNext").addEventListener("click",function(){cur=(cur+1)%gal.length;var im=gal[cur];openLb(cur,im.src,im.getAttribute("data-cap"),im.alt,im.getAttribute("data-ox"),im.getAttribute("data-oy"),im.getAttribute("data-z"));});
+document.querySelectorAll(".crop-img img").forEach(function(im){
+im.addEventListener("click",function(){lbImg.src=im.src;lbImg.alt=im.alt||"";lbCap.textContent=im.alt||"";lbImg.style.objectFit="cover";lbImg.style.transform="scale("+(im.getAttribute("data-z")||3)+")";lbImg.style.transformOrigin=(im.getAttribute("data-ox")||"50%")+" "+(im.getAttribute("data-oy")||"50%");lb.classList.add("open");});
+});
 document.addEventListener("keydown",function(e){
 if(!lb.classList.contains("open"))return;
 if(e.key==="Escape")lb.classList.remove("open");
