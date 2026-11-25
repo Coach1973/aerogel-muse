@@ -108,11 +108,14 @@ textarea{min-height:140px}
 .checks label{font-size:22px;font-weight:500;margin:0;padding:10px 14px;border:1px solid #7dd3fc;border-radius:999px;background:#f0f9ff;cursor:pointer}
 .checks input{width:22px;height:22px}
 .submit{width:100%;font-size:24px;font-weight:800;background:linear-gradient(90deg,#f97316,#ef4444);color:#fff;border:0;padding:18px;border-radius:999px;cursor:pointer;margin-top:22px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.gallery>div{overflow:hidden;border-radius:12px;aspect-ratio:16/9;min-width:0}.gallery img{border-radius:12px;cursor:zoom-in;object-fit:cover;width:100%;height:100%;transform:scale(var(--z,3));transform-origin:var(--ox,50%) var(--oy,50%)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:8px}
+.gallery .gal-cell{min-width:0}
+.gallery .gal-img{overflow:hidden;border-radius:12px;aspect-ratio:16/9;min-width:0}
+.gallery .gal-img img{border-radius:12px;cursor:zoom-in;object-fit:cover;width:100%;height:100%;transform:scale(var(--z,3));transform-origin:var(--ox,50%) var(--oy,50%)}
+.gal-cap{font-size:20px;color:#334155;margin:8px 2px 0}
 .lightbox{position:fixed;inset:0;background:rgba(15,42,68,.92);z-index:200;display:none;align-items:center;justify-content:center;flex-direction:column;padding:20px}
 .lightbox.open{display:flex}
-.lb-frame{width:min(96vw,1000px);height:70vh;overflow:hidden;border-radius:12px;flex:none}.lightbox img{width:100%;height:100%;object-fit:cover;transform:scale(3);transform-origin:78% 57%}
+.lb-frame{width:min(96vw,1000px);aspect-ratio:16/9;overflow:hidden;border-radius:12px;flex:none}.lightbox img{width:100%;height:100%;object-fit:cover;transform:scale(3);transform-origin:78% 57%}
 .lightbox p{color:#fff;font-size:22px;text-align:center;margin-top:14px}
 .lb-btn{font-size:22px;padding:12px 20px;border-radius:999px;border:0;background:#fff;color:#0f2a44;cursor:pointer;font-weight:700;margin:6px}
 .fx-table-wrap{overflow-x:auto}
@@ -149,7 +152,7 @@ section{padding:52px 0}
 <a href="#material">材料</a>
 <a href="#temp">溫度</a>
 <a href="#matrix">矩陣</a>
-<a href="#gallery">投影片</a>
+<a href="#gallery">全部照片</a>
 <a href="#coop" class="cta-mini">我要合作</a>
 </div>
 </div>
@@ -609,17 +612,222 @@ section{padding:52px 0}
 </div>
 </section>
 <section id="gallery" class="sec-warm">
-<div class="wrap reveal">
-<p class="kicker">無字插圖精選</p>
-<h2>圖片精選<br>點圖可放大</h2>
-<p>下方圖片只取原圖<wbr>無字區域裁切呈現，圖片裡不帶任何文字；全部文案都以本頁繁體字說明。</p>
+<div class="wrap">
+<p class="kicker">全部照片總覽</p>
+<h2>全部照片總覽<br>按原投影片順序，點圖可放大</h2>
+<p>以下 144 張照片按原投影片 00 至 22 順序排列，每一張都照著原圖複製，全部只取原圖無字區域裁切呈現，圖片裡不帶任何文字；全部文案都以本頁繁體字說明。</p>
+<h3 style="margin-top:36px">00 號投影片：封面（5 張）</h3>
 <div class="gallery">
-<div><img src="images/slide-07.webp" style="--ox:78%;--oy:57%;--z:3" data-ox="78%" data-oy="57%" data-z="3" alt="蓬鬆保暖絨纖維特寫" data-cap="蓬鬆纖維特寫"></div>
-<div><img src="images/slide-17.webp" style="--ox:50%;--oy:43%;--z:3.4" data-ox="50%" data-oy="43%" data-z="3.4" alt="白色保暖外套特寫" data-cap="白色外套特寫"></div>
-<div><img src="images/slide-18.webp" style="--ox:52%;--oy:50%;--z:3.5" data-ox="52%" data-oy="50%" data-z="3.5" alt="冬季棉被特寫" data-cap="冬季棉被特寫"></div>
-<div><img src="images/slide-19.webp" style="--ox:50%;--oy:40%;--z:3.2" data-ox="50%" data-oy="40%" data-z="3.2" alt="冬季登山靴特寫" data-cap="登山靴特寫"></div>
-<div><img src="images/slide-06.jpg" style="--ox:85%;--oy:45%;--z:3.5" data-ox="85%" data-oy="45%" data-z="3.5" alt="氣凝膠球體特寫" data-cap="氣凝膠球體特寫"></div>
-<div><img src="images/slide-05.webp" style="--ox:50%;--oy:48%;--z:3" data-ox="50%" data-oy="48%" data-z="3" alt="多孔保暖材料特寫" data-cap="多孔材料特寫"></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-00.webp" style="--ox:97.5%;--oy:15%;--z:5" data-ox="97.5%" data-oy="15%" data-z="5" alt="00 號投影片：雪山日出（右側山峰）" data-cap="00 號投影片：雪山日出（右側山峰）"></div><p class="gal-cap">00 號投影片：雪山日出（右側山峰）</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-00.webp" style="--ox:94.8%;--oy:61.2%;--z:3.5" data-ox="94.8%" data-oy="61.2%" data-z="3.5" alt="00 號投影片：氣凝膠多孔球體" data-cap="00 號投影片：氣凝膠多孔球體"></div><p class="gal-cap">00 號投影片：氣凝膠多孔球體</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-00.webp" style="--ox:100%;--oy:40.4%;--z:6" data-ox="100%" data-oy="40.4%" data-z="6" alt="00 號投影片：微觀多孔結構放大圓" data-cap="00 號投影片：微觀多孔結構放大圓"></div><p class="gal-cap">00 號投影片：微觀多孔結構放大圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-00.webp" style="--ox:27.1%;--oy:70.6%;--z:8" data-ox="27.1%" data-oy="70.6%" data-z="8" alt="00 號投影片：冰川湖面" data-cap="00 號投影片：冰川湖面"></div><p class="gal-cap">00 號投影片：冰川湖面</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-00.webp" style="--ox:5.7%;--oy:100%;--z:7" data-ox="5.7%" data-oy="100%" data-z="7" alt="00 號投影片：底部白色纖維波浪" data-cap="00 號投影片：底部白色纖維波浪"></div><p class="gal-cap">00 號投影片：底部白色纖維波浪</p></div>
+</div>
+<h3 style="margin-top:36px">01 號投影片：市場（5 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-01.webp" style="--ox:13.8%;--oy:32.5%;--z:5" data-ox="13.8%" data-oy="32.5%" data-z="5" alt="01 號投影片：漏斗上層雪山" data-cap="01 號投影片：漏斗上層雪山"></div><p class="gal-cap">01 號投影片：漏斗上層雪山</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-01.webp" style="--ox:13.8%;--oy:48.8%;--z:5" data-ox="13.8%" data-oy="48.8%" data-z="5" alt="01 號投影片：漏斗中層雪松林" data-cap="01 號投影片：漏斗中層雪松林"></div><p class="gal-cap">01 號投影片：漏斗中層雪松林</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-01.webp" style="--ox:13.8%;--oy:62.5%;--z:5" data-ox="13.8%" data-oy="62.5%" data-z="5" alt="01 號投影片：漏斗下層冰川" data-cap="01 號投影片：漏斗下層冰川"></div><p class="gal-cap">01 號投影片：漏斗下層冰川</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-01.webp" style="--ox:100%;--oy:34%;--z:4" data-ox="100%" data-oy="34%" data-z="4" alt="01 號投影片：地球儀" data-cap="01 號投影片：地球儀"></div><p class="gal-cap">01 號投影片：地球儀</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-01.webp" style="--ox:94%;--oy:12.7%;--z:4" data-ox="94%" data-oy="12.7%" data-z="4" alt="01 號投影片：雪山日出背景" data-cap="01 號投影片：雪山日出背景"></div><p class="gal-cap">01 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">02 號投影片：區域（8 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-02.webp" style="--ox:0%;--oy:39.7%;--z:8" data-ox="0%" data-oy="39.7%" data-z="8" alt="02 號投影片：中國上海外灘雪景" data-cap="02 號投影片：中國上海外灘雪景"></div><p class="gal-cap">02 號投影片：中國上海外灘雪景</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-02.webp" style="--ox:36.8%;--oy:39.2%;--z:6" data-ox="36.8%" data-oy="39.2%" data-z="6" alt="02 號投影片：歐洲阿爾卑斯小鎮" data-cap="02 號投影片：歐洲阿爾卑斯小鎮"></div><p class="gal-cap">02 號投影片：歐洲阿爾卑斯小鎮</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-02.webp" style="--ox:75.7%;--oy:39.5%;--z:7" data-ox="75.7%" data-oy="39.5%" data-z="7" alt="02 號投影片：北美雪山湖景" data-cap="02 號投影片：北美雪山湖景"></div><p class="gal-cap">02 號投影片：北美雪山湖景</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-02.webp" style="--ox:2%;--oy:59.1%;--z:8" data-ox="2%" data-oy="59.1%" data-z="8" alt="02 號投影片：俄羅斯聖瓦西里教堂" data-cap="02 號投影片：俄羅斯聖瓦西里教堂"></div><p class="gal-cap">02 號投影片：俄羅斯聖瓦西里教堂</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-02.webp" style="--ox:37.2%;--oy:59.3%;--z:7" data-ox="37.2%" data-oy="59.3%" data-z="7" alt="02 號投影片：日本富士山與城市" data-cap="02 號投影片：日本富士山與城市"></div><p class="gal-cap">02 號投影片：日本富士山與城市</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-02.webp" style="--ox:75.7%;--oy:59.3%;--z:7" data-ox="75.7%" data-oy="59.3%" data-z="7" alt="02 號投影片：中亞雪山古城" data-cap="02 號投影片：中亞雪山古城"></div><p class="gal-cap">02 號投影片：中亞雪山古城</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-02.webp" style="--ox:91.2%;--oy:12.5%;--z:5" data-ox="91.2%" data-oy="12.5%" data-z="5" alt="02 號投影片：地球儀" data-cap="02 號投影片：地球儀"></div><p class="gal-cap">02 號投影片：地球儀</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-02.webp" style="--ox:100%;--oy:90.7%;--z:11" data-ox="100%" data-oy="90.7%" data-z="11" alt="02 號投影片：氣凝膠球體一角（右下角）" data-cap="02 號投影片：氣凝膠球體一角（右下角）"></div><p class="gal-cap">02 號投影片：氣凝膠球體一角（右下角）</p></div>
+</div>
+<h3 style="margin-top:36px">03 號投影片：趨勢（9 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:28.8%;--oy:37.5%;--z:5" data-ox="28.8%" data-oy="37.5%" data-z="5" alt="03 號投影片：輕量化蓬鬆纖維" data-cap="03 號投影片：輕量化蓬鬆纖維"></div><p class="gal-cap">03 號投影片：輕量化蓬鬆纖維</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:100%;--oy:37.5%;--z:5" data-ox="100%" data-oy="37.5%" data-z="5" alt="03 號投影片：高效化絮片剖面" data-cap="03 號投影片：高效化絮片剖面"></div><p class="gal-cap">03 號投影片：高效化絮片剖面</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:25.6%;--oy:73.1%;--z:4.5" data-ox="25.6%" data-oy="73.1%" data-z="4.5" alt="03 號投影片：耐久化洗衣機與毛巾" data-cap="03 號投影片：耐久化洗衣機與毛巾"></div><p class="gal-cap">03 號投影片：耐久化洗衣機與毛巾</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:80.6%;--oy:73.3%;--z:10" data-ox="80.6%" data-oy="73.3%" data-z="10" alt="03 號投影片：場景化白色羽絨外套" data-cap="03 號投影片：場景化白色羽絨外套"></div><p class="gal-cap">03 號投影片：場景化白色羽絨外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:87.2%;--oy:73.3%;--z:10" data-ox="87.2%" data-oy="73.3%" data-z="10" alt="03 號投影片：場景化登山者" data-cap="03 號投影片：場景化登山者"></div><p class="gal-cap">03 號投影片：場景化登山者</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:93.9%;--oy:73.3%;--z:10" data-ox="93.9%" data-oy="73.3%" data-z="10" alt="03 號投影片：場景化臥室棉被" data-cap="03 號投影片：場景化臥室棉被"></div><p class="gal-cap">03 號投影片：場景化臥室棉被</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:100%;--oy:73.3%;--z:10" data-ox="100%" data-oy="73.3%" data-z="10" alt="03 號投影片：場景化白色運動鞋" data-cap="03 號投影片：場景化白色運動鞋"></div><p class="gal-cap">03 號投影片：場景化白色運動鞋</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:50%;--oy:38.9%;--z:10" data-ox="50%" data-oy="38.9%" data-z="10" alt="03 號投影片：中央氣凝膠球頂（無字區）" data-cap="03 號投影片：中央氣凝膠球頂（無字區）"></div><p class="gal-cap">03 號投影片：中央氣凝膠球頂（無字區）</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-03.webp" style="--ox:72.8%;--oy:0%;--z:6" data-ox="72.8%" data-oy="0%" data-z="6" alt="03 號投影片：雪山日出背景" data-cap="03 號投影片：雪山日出背景"></div><p class="gal-cap">03 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">04 號投影片：痛點（3 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-04.webp" style="--ox:52.7%;--oy:56.7%;--z:4" data-ox="52.7%" data-oy="56.7%" data-z="4" alt="04 號投影片：白色羽絨外套剖面" data-cap="04 號投影片：白色羽絨外套剖面"></div><p class="gal-cap">04 號投影片：白色羽絨外套剖面</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-04.webp" style="--ox:87.5%;--oy:11.2%;--z:5" data-ox="87.5%" data-oy="11.2%" data-z="5" alt="04 號投影片：雪山日出背景" data-cap="04 號投影片：雪山日出背景"></div><p class="gal-cap">04 號投影片：雪山日出背景</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-04.webp" style="--ox:0%;--oy:100%;--z:6" data-ox="0%" data-oy="100%" data-z="6" alt="04 號投影片：底部白色纖維波浪" data-cap="04 號投影片：底部白色纖維波浪"></div><p class="gal-cap">04 號投影片：底部白色纖維波浪</p></div>
+</div>
+<h3 style="margin-top:36px">05 號投影片：效率（6 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-05.webp" style="--ox:50%;--oy:42.5%;--z:3" data-ox="50%" data-oy="42.5%" data-z="3" alt="05 號投影片：中央多孔絮片大塊" data-cap="05 號投影片：中央多孔絮片大塊"></div><p class="gal-cap">05 號投影片：中央多孔絮片大塊</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-05.webp" style="--ox:66.3%;--oy:11.5%;--z:7" data-ox="66.3%" data-oy="11.5%" data-z="7" alt="05 號投影片：微觀多孔放大圓" data-cap="05 號投影片：微觀多孔放大圓"></div><p class="gal-cap">05 號投影片：微觀多孔放大圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-05.webp" style="--ox:23.3%;--oy:78.9%;--z:10" data-ox="23.3%" data-oy="78.9%" data-z="10" alt="05 號投影片：天平兩顆絨球" data-cap="05 號投影片：天平兩顆絨球"></div><p class="gal-cap">05 號投影片：天平兩顆絨球</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-05.webp" style="--ox:61.2%;--oy:80.4%;--z:9" data-ox="61.2%" data-oy="80.4%" data-z="9" alt="05 號投影片：等厚度兩塊絮片" data-cap="05 號投影片：等厚度兩塊絮片"></div><p class="gal-cap">05 號投影片：等厚度兩塊絮片</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-05.webp" style="--ox:96.2%;--oy:81.9%;--z:11" data-ox="96.2%" data-oy="81.9%" data-z="11" alt="05 號投影片：材料堆疊與金幣" data-cap="05 號投影片：材料堆疊與金幣"></div><p class="gal-cap">05 號投影片：材料堆疊與金幣</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-05.webp" style="--ox:91.1%;--oy:11.4%;--z:4.5" data-ox="91.1%" data-oy="11.4%" data-z="4.5" alt="05 號投影片：雪山日出背景" data-cap="05 號投影片：雪山日出背景"></div><p class="gal-cap">05 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">06 號投影片：氣凝膠材料（7 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-06.jpg" style="--ox:95%;--oy:35%;--z:3" data-ox="95%" data-oy="35%" data-z="3" alt="06 號投影片：大藍色多孔球體" data-cap="06 號投影片：大藍色多孔球體"></div><p class="gal-cap">06 號投影片：大藍色多孔球體</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-06.jpg" style="--ox:100%;--oy:22.4%;--z:6" data-ox="100%" data-oy="22.4%" data-z="6" alt="06 號投影片：微觀多孔放大圓" data-cap="06 號投影片：微觀多孔放大圓"></div><p class="gal-cap">06 號投影片：微觀多孔放大圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-06.jpg" style="--ox:7.7%;--oy:67.1%;--z:8" data-ox="7.7%" data-oy="67.1%" data-z="8" alt="06 號投影片：微觀顆粒" data-cap="06 號投影片：微觀顆粒"></div><p class="gal-cap">06 號投影片：微觀顆粒</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-06.jpg" style="--ox:39.7%;--oy:67.1%;--z:8" data-ox="39.7%" data-oy="67.1%" data-z="8" alt="06 號投影片：多孔結構塊" data-cap="06 號投影片：多孔結構塊"></div><p class="gal-cap">06 號投影片：多孔結構塊</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-06.jpg" style="--ox:70.6%;--oy:66%;--z:8" data-ox="70.6%" data-oy="66%" data-z="8" alt="06 號投影片：柔性纖維束" data-cap="06 號投影片：柔性纖維束"></div><p class="gal-cap">06 號投影片：柔性纖維束</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-06.jpg" style="--ox:93.2%;--oy:68.7%;--z:7" data-ox="93.2%" data-oy="68.7%" data-z="7" alt="06 號投影片：摺疊白布" data-cap="06 號投影片：摺疊白布"></div><p class="gal-cap">06 號投影片：摺疊白布</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-06.jpg" style="--ox:92.7%;--oy:12.7%;--z:4" data-ox="92.7%" data-oy="12.7%" data-z="4" alt="06 號投影片：雪山日出背景" data-cap="06 號投影片：雪山日出背景"></div><p class="gal-cap">06 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">07 號投影片：保暖絨（6 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-07.webp" style="--ox:100%;--oy:50%;--z:2.5" data-ox="100%" data-oy="50%" data-z="2.5" alt="07 號投影片：蓬鬆纖維大雲" data-cap="07 號投影片：蓬鬆纖維大雲"></div><p class="gal-cap">07 號投影片：蓬鬆纖維大雲</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-07.webp" style="--ox:100%;--oy:22.4%;--z:6" data-ox="100%" data-oy="22.4%" data-z="6" alt="07 號投影片：纖維放大圓" data-cap="07 號投影片：纖維放大圓"></div><p class="gal-cap">07 號投影片：纖維放大圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-07.webp" style="--ox:20.8%;--oy:83.8%;--z:7" data-ox="20.8%" data-oy="83.8%" data-z="7" alt="07 號投影片：冬季外套（白）" data-cap="07 號投影片：冬季外套（白）"></div><p class="gal-cap">07 號投影片：冬季外套（白）</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-07.webp" style="--ox:56%;--oy:84.8%;--z:6" data-ox="56%" data-oy="84.8%" data-z="6" alt="07 號投影片：藍色睡袋" data-cap="07 號投影片：藍色睡袋"></div><p class="gal-cap">07 號投影片：藍色睡袋</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-07.webp" style="--ox:87.7%;--oy:83.1%;--z:8" data-ox="87.7%" data-oy="83.1%" data-z="8" alt="07 號投影片：摺疊棉被" data-cap="07 號投影片：摺疊棉被"></div><p class="gal-cap">07 號投影片：摺疊棉被</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-07.webp" style="--ox:56.7%;--oy:4.7%;--z:4" data-ox="56.7%" data-oy="4.7%" data-z="4" alt="07 號投影片：雪山日出背景" data-cap="07 號投影片：雪山日出背景"></div><p class="gal-cap">07 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">08 號投影片：保暖絮片（4 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-08.webp" style="--ox:75.2%;--oy:52.8%;--z:3.5" data-ox="75.2%" data-oy="52.8%" data-z="3.5" alt="08 號投影片：五層絮片" data-cap="08 號投影片：五層絮片"></div><p class="gal-cap">08 號投影片：五層絮片</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-08.webp" style="--ox:85%;--oy:22%;--z:7" data-ox="85%" data-oy="22%" data-z="7" alt="08 號投影片：聚酯纖維網絡放大圓" data-cap="08 號投影片：聚酯纖維網絡放大圓"></div><p class="gal-cap">08 號投影片：聚酯纖維網絡放大圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-08.webp" style="--ox:60.7%;--oy:3.3%;--z:4" data-ox="60.7%" data-oy="3.3%" data-z="4" alt="08 號投影片：雪山日出背景" data-cap="08 號投影片：雪山日出背景"></div><p class="gal-cap">08 號投影片：雪山日出背景</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-08.webp" style="--ox:0%;--oy:100%;--z:5" data-ox="0%" data-oy="100%" data-z="5" alt="08 號投影片：底部白色纖維波浪" data-cap="08 號投影片：底部白色纖維波浪"></div><p class="gal-cap">08 號投影片：底部白色纖維波浪</p></div>
+</div>
+<h3 style="margin-top:36px">09 號投影片：產業鏈（10 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:3.2%;--oy:40.4%;--z:6" data-ox="3.2%" data-oy="40.4%" data-z="6" alt="09 號投影片：氣凝膠球群" data-cap="09 號投影片：氣凝膠球群"></div><p class="gal-cap">09 號投影片：氣凝膠球群</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:14%;--oy:40.4%;--z:6" data-ox="14%" data-oy="40.4%" data-z="6" alt="09 號投影片：氣凝膠功能母粒" data-cap="09 號投影片：氣凝膠功能母粒"></div><p class="gal-cap">09 號投影片：氣凝膠功能母粒</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:6%;--oy:61.5%;--z:11" data-ox="6%" data-oy="61.5%" data-z="11" alt="09 號投影片：分子結構模型" data-cap="09 號投影片：分子結構模型"></div><p class="gal-cap">09 號投影片：分子結構模型</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:16.4%;--oy:68%;--z:6" data-ox="16.4%" data-oy="68%" data-z="6" alt="09 號投影片：培養皿母粒" data-cap="09 號投影片：培養皿母粒"></div><p class="gal-cap">09 號投影片：培養皿母粒</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:54.8%;--oy:40.4%;--z:6" data-ox="54.8%" data-oy="40.4%" data-z="6" alt="09 號投影片：功能母粒" data-cap="09 號投影片：功能母粒"></div><p class="gal-cap">09 號投影片：功能母粒</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:59.6%;--oy:40.4%;--z:6" data-ox="59.6%" data-oy="40.4%" data-z="6" alt="09 號投影片：功能短纖維束" data-cap="09 號投影片：功能短纖維束"></div><p class="gal-cap">09 號投影片：功能短纖維束</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:68%;--oy:40.4%;--z:6" data-ox="68%" data-oy="40.4%" data-z="6" alt="09 號投影片：保暖絨" data-cap="09 號投影片：保暖絨"></div><p class="gal-cap">09 號投影片：保暖絨</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:75.2%;--oy:40.4%;--z:6" data-ox="75.2%" data-oy="40.4%" data-z="6" alt="09 號投影片：保暖絮片摺疊" data-cap="09 號投影片：保暖絮片摺疊"></div><p class="gal-cap">09 號投影片：保暖絮片摺疊</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:56%;--oy:66.8%;--z:6" data-ox="56%" data-oy="66.8%" data-z="6" alt="09 號投影片：紡絲工廠" data-cap="09 號投影片：紡絲工廠"></div><p class="gal-cap">09 號投影片：紡絲工廠</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-09.jpg" style="--ox:78%;--oy:4.5%;--z:7" data-ox="78%" data-oy="4.5%" data-z="7" alt="09 號投影片：登山者雪山頂" data-cap="09 號投影片：登山者雪山頂"></div><p class="gal-cap">09 號投影片：登山者雪山頂</p></div>
+</div>
+<h3 style="margin-top:36px">10 號投影片：技術（6 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-10.webp" style="--ox:2.5%;--oy:40%;--z:5" data-ox="2.5%" data-oy="40%" data-z="5" alt="10 號投影片：氣凝膠原材料球" data-cap="10 號投影片：氣凝膠原材料球"></div><p class="gal-cap">10 號投影片：氣凝膠原材料球</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-10.webp" style="--ox:23.8%;--oy:40%;--z:5" data-ox="23.8%" data-oy="40%" data-z="5" alt="10 號投影片：氣凝膠功能母粒" data-cap="10 號投影片：氣凝膠功能母粒"></div><p class="gal-cap">10 號投影片：氣凝膠功能母粒</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-10.webp" style="--ox:45%;--oy:40%;--z:5" data-ox="45%" data-oy="40%" data-z="5" alt="10 號投影片：功能聚酯短纖維束" data-cap="10 號投影片：功能聚酯短纖維束"></div><p class="gal-cap">10 號投影片：功能聚酯短纖維束</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-10.webp" style="--ox:67.5%;--oy:40%;--z:5" data-ox="67.5%" data-oy="40%" data-z="5" alt="10 號投影片：保暖絨與絮片" data-cap="10 號投影片：保暖絨與絮片"></div><p class="gal-cap">10 號投影片：保暖絨與絮片</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-10.webp" style="--ox:90%;--oy:40%;--z:5" data-ox="90%" data-oy="40%" data-z="5" alt="10 號投影片：性能驗證儀器" data-cap="10 號投影片：性能驗證儀器"></div><p class="gal-cap">10 號投影片：性能驗證儀器</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-10.webp" style="--ox:100%;--oy:12.7%;--z:4" data-ox="100%" data-oy="12.7%" data-z="4" alt="10 號投影片：雪山日出背景" data-cap="10 號投影片：雪山日出背景"></div><p class="gal-cap">10 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">11 號投影片：價值（2 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-11.webp" style="--ox:52.8%;--oy:57%;--z:3.5" data-ox="52.8%" data-oy="57%" data-z="3.5" alt="11 號投影片：中央藍色網狀球" data-cap="11 號投影片：中央藍色網狀球"></div><p class="gal-cap">11 號投影片：中央藍色網狀球</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-11.webp" style="--ox:69.2%;--oy:0.8%;--z:6" data-ox="69.2%" data-oy="0.8%" data-z="6" alt="11 號投影片：雪山日出背景" data-cap="11 號投影片：雪山日出背景"></div><p class="gal-cap">11 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">12 號投影片：對標（5 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-12.webp" style="--ox:6.8%;--oy:45.9%;--z:7" data-ox="6.8%" data-oy="45.9%" data-z="7" alt="12 號投影片：天然羽絨" data-cap="12 號投影片：天然羽絨"></div><p class="gal-cap">12 號投影片：天然羽絨</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-12.webp" style="--ox:33.7%;--oy:45.9%;--z:7" data-ox="33.7%" data-oy="45.9%" data-z="7" alt="12 號投影片：傳統聚酯短纖維" data-cap="12 號投影片：傳統聚酯短纖維"></div><p class="gal-cap">12 號投影片：傳統聚酯短纖維</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-12.webp" style="--ox:60.5%;--oy:45.9%;--z:7" data-ox="60.5%" data-oy="45.9%" data-z="7" alt="12 號投影片：高性能合成中空纖維" data-cap="12 號投影片：高性能合成中空纖維"></div><p class="gal-cap">12 號投影片：高性能合成中空纖維</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-12.webp" style="--ox:88.5%;--oy:45.9%;--z:7" data-ox="88.5%" data-oy="45.9%" data-z="7" alt="12 號投影片：氣凝膠複合多孔球" data-cap="12 號投影片：氣凝膠複合多孔球"></div><p class="gal-cap">12 號投影片：氣凝膠複合多孔球</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-12.webp" style="--ox:64.4%;--oy:3.2%;--z:6" data-ox="64.4%" data-oy="3.2%" data-z="6" alt="12 號投影片：雪山日出背景" data-cap="12 號投影片：雪山日出背景"></div><p class="gal-cap">12 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">13 號投影片：五級溫度應用（6 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-13.webp" style="--ox:3.2%;--oy:57.2%;--z:6" data-ox="3.2%" data-oy="57.2%" data-z="6" alt="13 號投影片：淺藍外套" data-cap="13 號投影片：淺藍外套"></div><p class="gal-cap">13 號投影片：淺藍外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-13.webp" style="--ox:24.8%;--oy:57.2%;--z:6" data-ox="24.8%" data-oy="57.2%" data-z="6" alt="13 號投影片：白色外套" data-cap="13 號投影片：白色外套"></div><p class="gal-cap">13 號投影片：白色外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-13.webp" style="--ox:47.6%;--oy:57.2%;--z:6" data-ox="47.6%" data-oy="57.2%" data-z="6" alt="13 號投影片：藍色外套" data-cap="13 號投影片：藍色外套"></div><p class="gal-cap">13 號投影片：藍色外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-13.webp" style="--ox:71.6%;--oy:57.2%;--z:6" data-ox="71.6%" data-oy="57.2%" data-z="6" alt="13 號投影片：紅色外套" data-cap="13 號投影片：紅色外套"></div><p class="gal-cap">13 號投影片：紅色外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-13.webp" style="--ox:95.6%;--oy:57.2%;--z:6" data-ox="95.6%" data-oy="57.2%" data-z="6" alt="13 號投影片：黑色毛領外套" data-cap="13 號投影片：黑色毛領外套"></div><p class="gal-cap">13 號投影片：黑色毛領外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-13.webp" style="--ox:64.4%;--oy:3.2%;--z:6" data-ox="64.4%" data-oy="3.2%" data-z="6" alt="13 號投影片：雪山日出背景" data-cap="13 號投影片：雪山日出背景"></div><p class="gal-cap">13 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">14 號投影片：產品開發矩陣（8 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-14.webp" style="--ox:25.2%;--oy:32%;--z:9" data-ox="25.2%" data-oy="32%" data-z="9" alt="14 號投影片：城市冬裝灰外套" data-cap="14 號投影片：城市冬裝灰外套"></div><p class="gal-cap">14 號投影片：城市冬裝灰外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-14.webp" style="--ox:39.9%;--oy:32%;--z:9" data-ox="39.9%" data-oy="32%" data-z="9" alt="14 號投影片：戶外服裝橘外套" data-cap="14 號投影片：戶外服裝橘外套"></div><p class="gal-cap">14 號投影片：戶外服裝橘外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-14.webp" style="--ox:54.5%;--oy:32%;--z:9" data-ox="54.5%" data-oy="32%" data-z="9" alt="14 號投影片：冬季被芯摺疊" data-cap="14 號投影片：冬季被芯摺疊"></div><p class="gal-cap">14 號投影片：冬季被芯摺疊</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-14.webp" style="--ox:69.1%;--oy:32%;--z:9" data-ox="69.1%" data-oy="32%" data-z="9" alt="14 號投影片：戶外睡袋" data-cap="14 號投影片：戶外睡袋"></div><p class="gal-cap">14 號投影片：戶外睡袋</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-14.webp" style="--ox:87.1%;--oy:32%;--z:9" data-ox="87.1%" data-oy="32%" data-z="9" alt="14 號投影片：冬季鞋靴" data-cap="14 號投影片：冬季鞋靴"></div><p class="gal-cap">14 號投影片：冬季鞋靴</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-14.webp" style="--ox:1.1%;--oy:51.1%;--z:10" data-ox="1.1%" data-oy="51.1%" data-z="10" alt="14 號投影片：保暖絨圓" data-cap="14 號投影片：保暖絨圓"></div><p class="gal-cap">14 號投影片：保暖絨圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-14.webp" style="--ox:1.1%;--oy:63.3%;--z:10" data-ox="1.1%" data-oy="63.3%" data-z="10" alt="14 號投影片：保暖絮片摺疊" data-cap="14 號投影片：保暖絮片摺疊"></div><p class="gal-cap">14 號投影片：保暖絮片摺疊</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-14.webp" style="--ox:64.4%;--oy:3.2%;--z:6" data-ox="64.4%" data-oy="3.2%" data-z="6" alt="14 號投影片：雪山日出背景" data-cap="14 號投影片：雪山日出背景"></div><p class="gal-cap">14 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">15 號投影片：證據（5 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-15.webp" style="--ox:5.6%;--oy:45.2%;--z:6" data-ox="5.6%" data-oy="45.2%" data-z="6" alt="15 號投影片：電子天平" data-cap="15 號投影片：電子天平"></div><p class="gal-cap">15 號投影片：電子天平</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-15.webp" style="--ox:32%;--oy:45.2%;--z:6" data-ox="32%" data-oy="45.2%" data-z="6" alt="15 號投影片：厚度計" data-cap="15 號投影片：厚度計"></div><p class="gal-cap">15 號投影片：厚度計</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-15.webp" style="--ox:62%;--oy:45.2%;--z:6" data-ox="62%" data-oy="45.2%" data-z="6" alt="15 號投影片：熱阻測試箱" data-cap="15 號投影片：熱阻測試箱"></div><p class="gal-cap">15 號投影片：熱阻測試箱</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-15.webp" style="--ox:90.8%;--oy:45.2%;--z:6" data-ox="90.8%" data-oy="45.2%" data-z="6" alt="15 號投影片：壓縮測試機" data-cap="15 號投影片：壓縮測試機"></div><p class="gal-cap">15 號投影片：壓縮測試機</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-15.webp" style="--ox:64.4%;--oy:3.2%;--z:6" data-ox="64.4%" data-oy="3.2%" data-z="6" alt="15 號投影片：雪山日出背景" data-cap="15 號投影片：雪山日出背景"></div><p class="gal-cap">15 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">16 號投影片：產品應用（6 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-16.webp" style="--ox:50%;--oy:55.3%;--z:4" data-ox="50%" data-oy="55.3%" data-z="4" alt="16 號投影片：中央藍色網狀球" data-cap="16 號投影片：中央藍色網狀球"></div><p class="gal-cap">16 號投影片：中央藍色網狀球</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-16.webp" style="--ox:26.7%;--oy:40.7%;--z:7" data-ox="26.7%" data-oy="40.7%" data-z="7" alt="16 號投影片：服裝白色外套" data-cap="16 號投影片：服裝白色外套"></div><p class="gal-cap">16 號投影片：服裝白色外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-16.webp" style="--ox:65.2%;--oy:40.7%;--z:7" data-ox="65.2%" data-oy="40.7%" data-z="7" alt="16 號投影片：戶外帳篷與睡袋" data-cap="16 號投影片：戶外帳篷與睡袋"></div><p class="gal-cap">16 號投影片：戶外帳篷與睡袋</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-16.webp" style="--ox:24.3%;--oy:67.5%;--z:7" data-ox="24.3%" data-oy="67.5%" data-z="7" alt="16 號投影片：家紡摺疊棉被" data-cap="16 號投影片：家紡摺疊棉被"></div><p class="gal-cap">16 號投影片：家紡摺疊棉被</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-16.webp" style="--ox:71%;--oy:68.7%;--z:7" data-ox="71%" data-oy="68.7%" data-z="7" alt="16 號投影片：鞋材登山靴" data-cap="16 號投影片：鞋材登山靴"></div><p class="gal-cap">16 號投影片：鞋材登山靴</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-16.webp" style="--ox:64.4%;--oy:3.2%;--z:6" data-ox="64.4%" data-oy="3.2%" data-z="6" alt="16 號投影片：雪山日出背景" data-cap="16 號投影片：雪山日出背景"></div><p class="gal-cap">16 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">17 號投影片：衣服範例（5 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-17.webp" style="--ox:52.5%;--oy:46.2%;--z:5" data-ox="52.5%" data-oy="46.2%" data-z="5" alt="17 號投影片：中央白色羽絨外套" data-cap="17 號投影片：中央白色羽絨外套"></div><p class="gal-cap">17 號投影片：中央白色羽絨外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-17.webp" style="--ox:2%;--oy:38%;--z:6" data-ox="2%" data-oy="38%" data-z="6" alt="17 號投影片：保暖絨圓" data-cap="17 號投影片：保暖絨圓"></div><p class="gal-cap">17 號投影片：保暖絨圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-17.webp" style="--ox:66.8%;--oy:38%;--z:6" data-ox="66.8%" data-oy="38%" data-z="6" alt="17 號投影片：保暖絮片圓" data-cap="17 號投影片：保暖絮片圓"></div><p class="gal-cap">17 號投影片：保暖絮片圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-17.webp" style="--ox:18.5%;--oy:68.7%;--z:7" data-ox="18.5%" data-oy="68.7%" data-z="7" alt="17 號投影片：服裝結構三層剖面" data-cap="17 號投影片：服裝結構三層剖面"></div><p class="gal-cap">17 號投影片：服裝結構三層剖面</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-17.webp" style="--ox:64.4%;--oy:3.2%;--z:6" data-ox="64.4%" data-oy="3.2%" data-z="6" alt="17 號投影片：雪山日出背景" data-cap="17 號投影片：雪山日出背景"></div><p class="gal-cap">17 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">18 號投影片：棉被範例（5 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-18.webp" style="--ox:50%;--oy:38%;--z:4" data-ox="50%" data-oy="38%" data-z="4" alt="18 號投影片：臥室大床全景" data-cap="18 號投影片：臥室大床全景"></div><p class="gal-cap">18 號投影片：臥室大床全景</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-18.webp" style="--ox:2.2%;--oy:38.3%;--z:7" data-ox="2.2%" data-oy="38.3%" data-z="7" alt="18 號投影片：保暖絨圓" data-cap="18 號投影片：保暖絨圓"></div><p class="gal-cap">18 號投影片：保暖絨圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-18.webp" style="--ox:71.6%;--oy:38%;--z:6" data-ox="71.6%" data-oy="38%" data-z="6" alt="18 號投影片：保暖絮片圓" data-cap="18 號投影片：保暖絮片圓"></div><p class="gal-cap">18 號投影片：保暖絮片圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-18.webp" style="--ox:18.5%;--oy:68.7%;--z:7" data-ox="18.5%" data-oy="68.7%" data-z="7" alt="18 號投影片：被芯結構三層剖面" data-cap="18 號投影片：被芯結構三層剖面"></div><p class="gal-cap">18 號投影片：被芯結構三層剖面</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-18.webp" style="--ox:64.4%;--oy:3.2%;--z:6" data-ox="64.4%" data-oy="3.2%" data-z="6" alt="18 號投影片：雪山日出背景" data-cap="18 號投影片：雪山日出背景"></div><p class="gal-cap">18 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">19 號投影片：鞋子範例（8 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-19.webp" style="--ox:51.4%;--oy:38.8%;--z:3.5" data-ox="51.4%" data-oy="38.8%" data-z="3.5" alt="19 號投影片：中央登山靴" data-cap="19 號投影片：中央登山靴"></div><p class="gal-cap">19 號投影片：中央登山靴</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-19.webp" style="--ox:2%;--oy:38%;--z:6" data-ox="2%" data-oy="38%" data-z="6" alt="19 號投影片：保暖絨圓" data-cap="19 號投影片：保暖絨圓"></div><p class="gal-cap">19 號投影片：保暖絨圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-19.webp" style="--ox:71.6%;--oy:38%;--z:6" data-ox="71.6%" data-oy="38%" data-z="6" alt="19 號投影片：保暖絮片圓" data-cap="19 號投影片：保暖絮片圓"></div><p class="gal-cap">19 號投影片：保暖絮片圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-19.webp" style="--ox:8%;--oy:77.6%;--z:6" data-ox="8%" data-oy="77.6%" data-z="6" alt="19 號投影片：鞋子結構剖面" data-cap="19 號投影片：鞋子結構剖面"></div><p class="gal-cap">19 號投影片：鞋子結構剖面</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-19.webp" style="--ox:44.3%;--oy:76.3%;--z:8" data-ox="44.3%" data-oy="76.3%" data-z="8" alt="19 號投影片：戶外登山" data-cap="19 號投影片：戶外登山"></div><p class="gal-cap">19 號投影片：戶外登山</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-19.webp" style="--ox:55.7%;--oy:76.3%;--z:8" data-ox="55.7%" data-oy="76.3%" data-z="8" alt="19 號投影片：冬季通勤" data-cap="19 號投影片：冬季通勤"></div><p class="gal-cap">19 號投影片：冬季通勤</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-19.webp" style="--ox:69.4%;--oy:76.3%;--z:8" data-ox="69.4%" data-oy="76.3%" data-z="8" alt="19 號投影片：日常保暖" data-cap="19 號投影片：日常保暖"></div><p class="gal-cap">19 號投影片：日常保暖</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-19.webp" style="--ox:64.4%;--oy:3.2%;--z:6" data-ox="64.4%" data-oy="3.2%" data-z="6" alt="19 號投影片：雪山日出背景" data-cap="19 號投影片：雪山日出背景"></div><p class="gal-cap">19 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">20 號投影片：從材料科技到溫暖生活（11 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:8%;--oy:20.8%;--z:7" data-ox="8%" data-oy="20.8%" data-z="7" alt="20 號投影片：氣凝膠原材料粉末" data-cap="20 號投影片：氣凝膠原材料粉末"></div><p class="gal-cap">20 號投影片：氣凝膠原材料粉末</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:35.1%;--oy:21.4%;--z:8" data-ox="35.1%" data-oy="21.4%" data-z="8" alt="20 號投影片：氣凝膠功能母粒" data-cap="20 號投影片：氣凝膠功能母粒"></div><p class="gal-cap">20 號投影片：氣凝膠功能母粒</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:61.2%;--oy:21.9%;--z:9" data-ox="61.2%" data-oy="21.9%" data-z="9" alt="20 號投影片：功能聚酯短纖維" data-cap="20 號投影片：功能聚酯短纖維"></div><p class="gal-cap">20 號投影片：功能聚酯短纖維</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:19.1%;--oy:39.7%;--z:8" data-ox="19.1%" data-oy="39.7%" data-z="8" alt="20 號投影片：保暖絨圓" data-cap="20 號投影片：保暖絨圓"></div><p class="gal-cap">20 號投影片：保暖絨圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:51.1%;--oy:39.7%;--z:8" data-ox="51.1%" data-oy="39.7%" data-z="8" alt="20 號投影片：保暖絮片圓" data-cap="20 號投影片：保暖絮片圓"></div><p class="gal-cap">20 號投影片：保暖絮片圓</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:3.3%;--oy:64%;--z:7" data-ox="3.3%" data-oy="64%" data-z="7" alt="20 號投影片：服裝兩件外套" data-cap="20 號投影片：服裝兩件外套"></div><p class="gal-cap">20 號投影片：服裝兩件外套</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:30.2%;--oy:64%;--z:7" data-ox="30.2%" data-oy="64%" data-z="7" alt="20 號投影片：家紡臥室棉被" data-cap="20 號投影片：家紡臥室棉被"></div><p class="gal-cap">20 號投影片：家紡臥室棉被</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:58%;--oy:63.7%;--z:8" data-ox="58%" data-oy="63.7%" data-z="8" alt="20 號投影片：戶外背包與帳篷" data-cap="20 號投影片：戶外背包與帳篷"></div><p class="gal-cap">20 號投影片：戶外背包與帳篷</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:85%;--oy:64%;--z:7" data-ox="85%" data-oy="64%" data-z="7" alt="20 號投影片：鞋材登山靴" data-cap="20 號投影片：鞋材登山靴"></div><p class="gal-cap">20 號投影片：鞋材登山靴</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:92.8%;--oy:24.3%;--z:5.5" data-ox="92.8%" data-oy="24.3%" data-z="5.5" alt="20 號投影片：登山者雪山" data-cap="20 號投影片：登山者雪山"></div><p class="gal-cap">20 號投影片：登山者雪山</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-20.jpg" style="--ox:75.2%;--oy:3.2%;--z:6" data-ox="75.2%" data-oy="3.2%" data-z="6" alt="20 號投影片：雪山日出背景" data-cap="20 號投影片：雪山日出背景"></div><p class="gal-cap">20 號投影片：雪山日出背景</p></div>
+</div>
+<h3 style="margin-top:36px">21 號投影片：共同開發（6 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-21.jpg" style="--ox:7.5%;--oy:46.2%;--z:12" data-ox="7.5%" data-oy="46.2%" data-z="12" alt="21 號投影片：設計討論" data-cap="21 號投影片：設計討論"></div><p class="gal-cap">21 號投影片：設計討論</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-21.jpg" style="--ox:27.1%;--oy:46.2%;--z:12" data-ox="27.1%" data-oy="46.2%" data-z="12" alt="21 號投影片：保暖絨與絮片" data-cap="21 號投影片：保暖絨與絮片"></div><p class="gal-cap">21 號投影片：保暖絨與絮片</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-21.jpg" style="--ox:46.7%;--oy:46.2%;--z:12" data-ox="46.7%" data-oy="46.2%" data-z="12" alt="21 號投影片：白色外套試樣" data-cap="21 號投影片：白色外套試樣"></div><p class="gal-cap">21 號投影片：白色外套試樣</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-21.jpg" style="--ox:66.4%;--oy:46.2%;--z:12" data-ox="66.4%" data-oy="46.2%" data-z="12" alt="21 號投影片：實驗室檢測" data-cap="21 號投影片：實驗室檢測"></div><p class="gal-cap">21 號投影片：實驗室檢測</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-21.jpg" style="--ox:87.1%;--oy:46.2%;--z:12" data-ox="87.1%" data-oy="46.2%" data-z="12" alt="21 號投影片：外套靴被終端應用" data-cap="21 號投影片：外套靴被終端應用"></div><p class="gal-cap">21 號投影片：外套靴被終端應用</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-21.jpg" style="--ox:84.3%;--oy:10%;--z:8" data-ox="84.3%" data-oy="10%" data-z="8" alt="21 號投影片：登山者雪山頂" data-cap="21 號投影片：登山者雪山頂"></div><p class="gal-cap">21 號投影片：登山者雪山頂</p></div>
+</div>
+<h3 style="margin-top:36px">22 號投影片：封底（8 張）</h3>
+<div class="gallery">
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-22.jpg" style="--ox:100%;--oy:16.7%;--z:2.5" data-ox="100%" data-oy="16.7%" data-z="2.5" alt="22 號投影片：多層絮片大圖" data-cap="22 號投影片：多層絮片大圖"></div><p class="gal-cap">22 號投影片：多層絮片大圖</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-22.jpg" style="--ox:36.3%;--oy:39.7%;--z:8" data-ox="36.3%" data-oy="39.7%" data-z="8" alt="22 號投影片：登山者雪山" data-cap="22 號投影片：登山者雪山"></div><p class="gal-cap">22 號投影片：登山者雪山</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-22.jpg" style="--ox:11.5%;--oy:62.8%;--z:7" data-ox="11.5%" data-oy="62.8%" data-z="7" alt="22 號投影片：氣凝膠球群" data-cap="22 號投影片：氣凝膠球群"></div><p class="gal-cap">22 號投影片：氣凝膠球群</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-22.jpg" style="--ox:34.8%;--oy:62.8%;--z:7" data-ox="34.8%" data-oy="62.8%" data-z="7" alt="22 號投影片：多層絮片" data-cap="22 號投影片：多層絮片"></div><p class="gal-cap">22 號投影片：多層絮片</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-22.jpg" style="--ox:59.3%;--oy:62.8%;--z:7" data-ox="59.3%" data-oy="62.8%" data-z="7" alt="22 號投影片：外套與抱枕" data-cap="22 號投影片：外套與抱枕"></div><p class="gal-cap">22 號投影片：外套與抱枕</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-22.jpg" style="--ox:83.8%;--oy:62.8%;--z:7" data-ox="83.8%" data-oy="62.8%" data-z="7" alt="22 號投影片：成長柱狀圖" data-cap="22 號投影片：成長柱狀圖"></div><p class="gal-cap">22 號投影片：成長柱狀圖</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-22.jpg" style="--ox:24.9%;--oy:88.9%;--z:8" data-ox="24.9%" data-oy="88.9%" data-z="8" alt="22 號投影片：底部雪山湖與氣凝膠球" data-cap="22 號投影片：底部雪山湖與氣凝膠球"></div><p class="gal-cap">22 號投影片：底部雪山湖與氣凝膠球</p></div>
+<div class="gal-cell"><div class="gal-img"><img src="images/slide-22.jpg" style="--ox:59.6%;--oy:3.2%;--z:6" data-ox="59.6%" data-oy="3.2%" data-z="6" alt="22 號投影片：雪山日出背景" data-cap="22 號投影片：雪山日出背景"></div><p class="gal-cap">22 號投影片：雪山日出背景</p></div>
 </div>
 </div>
 </section>
@@ -637,7 +845,7 @@ section{padding:52px 0}
 <tr><td>05</td><td>溫度滑桿拖曳</td><td>溫度等級滑桿，拖動即切換等級</td></tr>
 <tr><td>06</td><td>對照表切換</td><td>對標表格按材料類型篩選</td></tr>
 <tr><td>07</td><td>產品矩陣篩選</td><td>產品矩陣按服裝、戶外、家紡、鞋材篩選</td></tr>
-<tr><td>08</td><td>圖片燈箱</td><td>全部 23 張投影片點圖放大，上一張、下一張切換</td></tr>
+<tr><td>08</td><td>圖片燈箱</td><td>全部 144 張照片點圖放大，上一張、下一張切換</td></tr>
 <tr><td>09</td><td>跑馬燈</td><td>主視覺下方關鍵字橫向循環跑動</td></tr>
 <tr><td>10</td><td>懸浮卡片</td><td>市場、區域、價值等卡片滑過上浮加陰影</td></tr>
 <tr><td>11</td><td>漸層動畫</td><td>主標題漸層文字色彩流動</td></tr>
