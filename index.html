@@ -28,11 +28,12 @@ small{font-size:20px}
 .nav-links{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
 .nav-links a{font-size:20px;color:#334155;text-decoration:none;padding:8px 12px;border-radius:999px;border:1px solid #e2e8f0;background:#fff}
 .nav-links a:hover{background:#fef3c7;border-color:#f59e0b}
-.cta-mini{font-size:20px;background:#ea580c;color:#fff !important;border-color:#ea580c !important;font-weight:700}
+.nav-links a.cta-mini{font-size:20px;background:#c2410c !important;color:#fff !important;border-color:#c2410c !important;font-weight:800;padding:10px 18px}
+.nav-links a.cta-mini:hover{background:#9a3412 !important;color:#fff !important;border-color:#9a3412 !important}
 .hero{position:relative;min-height:720px;display:flex;align-items:flex-end;overflow:hidden;background:#1e293b}
-.hero-bg{position:absolute;inset:-40px 0;background-image:url("images/slide-00.webp");background-size:cover;background-position:center;will-change:transform}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.62) 62%,rgba(30,41,59,.92))}
-.hero-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:90px 22px 56px;color:#fff;width:100%}
+.hero-bg{position:absolute;inset:-40px 0;background-image:url("images/slide-00.webp");background-size:cover;background-position:center top;will-change:transform;filter:blur(3px) brightness(.82);transform:scale(1.06)}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.55),rgba(15,23,42,.78) 62%,rgba(15,23,42,.95))}
+.hero-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:36px 28px 40px;color:#fff;width:100%;background:rgba(15,23,42,.62);border-radius:24px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
 .eyebrow{font-size:22px;letter-spacing:4px;color:#fde68a;font-weight:700}
 .hero h1{color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.45)}
 .hero p.lead{font-size:26px;color:#fff7ed;max-width:860px}
@@ -57,10 +58,10 @@ section{padding:72px 0}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;min-width:0}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;min-width:0}
 .grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;min-width:0}
-.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:26px;box-shadow:0 6px 22px rgba(15,23,42,.07);transition:transform .25s,box-shadow .25s;min-width:0}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:26px 28px 26px 26px;overflow-wrap:break-word;box-shadow:0 6px 22px rgba(15,23,42,.07);transition:transform .25s,box-shadow .25s;min-width:0}
 .card:hover{transform:translateY(-8px);box-shadow:0 18px 36px rgba(234,88,12,.18)}
 .card h3{color:#92400e}
-.num{font-size:52px;font-weight:900;color:#ea580c;line-height:1.1}
+.num{font-size:38px;font-weight:900;color:#ea580c;line-height:1.15;white-space:nowrap}
 .num-label{font-size:22px;font-weight:700}
 .grad-text{background:linear-gradient(90deg,#ea580c,#db2777,#7c3aed,#ea580c);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradmove 6s linear infinite}
 @keyframes gradmove{from{background-position:0% 0}to{background-position:300% 0}}
@@ -121,7 +122,7 @@ h3{font-size:26px}
 .hero{min-height:620px}
 .grid2,.grid3,.grid4{grid-template-columns:1fr}
 .gallery{grid-template-columns:repeat(2,1fr)}
-.num{font-size:44px}
+.num{font-size:38px}
 .temp-level{font-size:36px}
 section{padding:52px 0}
 .btn{font-size:22px;padding:14px 22px}
@@ -551,7 +552,7 @@ section{padding:52px 0}
 <div class="grid3">
 <div class="card coop coop-card"><h3>品牌代理</h3><p class="who">適合誰：有通路、有客戶、有品牌操作經驗的團隊</p><p><strong>提供什麼：</strong>材料與產品方案、應用說明、試樣支持、市場資料。</p><p><strong>下一步：</strong>填表單註明「品牌代理」與想做的區域、產品，我們約時間討論代理範圍與合作條件。</p></div>
 <div class="card coop coop-card"><h3>代工生產</h3><p class="who">適合誰：有服裝、家紡、鞋材或戶外產品生產能力的工廠</p><p><strong>提供什麼：</strong>保暖絨與保暖絮片材料、結構建議、試樣與工藝討論。</p><p><strong>下一步：</strong>填表單註明「代工生產」與產能、擅長品類，我們討論試樣與量產流程。</p></div>
-<div class="card coop coop-card"><h3>加盟經營</h3><p class="who">適合誰：想用新一代保暖產品開店、做品牌、做區域市場的經營者</p><p><strong>提供什麼：</strong>產品組合建議、應用場景說明、品牌與市場資料。</p><p><strong>下一步：</strong>填表單註明「加盟經營」與想做的城市、店型，我們討論經營模式與起步方案。</p></div>
+<div class="card coop coop-card"><h3>加盟經營</h3><p class="who">適合誰：想開店、做品牌、做區域市場的經營者</p><p><strong>提供什麼：</strong>產品組合建議、應用場景說明、品牌與市場資料。</p><p><strong>下一步：</strong>填表單註明「加盟經營」與想做的城市、店型，我們討論經營模式與起步方案。</p></div>
 <div class="card coop coop-card"><h3>聯合研發</h3><p class="who">適合誰：有產品想法、想做出差異化新品的品牌與設計團隊</p><p><strong>提供什麼：</strong>五階段共同開發流程，從需求確認、材料選型、試樣開發、性能驗證到終端應用。</p><p><strong>下一步：</strong>填表單註明「聯合研發」與產品構想，我們約時間討論研發方向與時程。</p></div>
 <div class="card coop coop-card"><h3>長期材料合作</h3><p class="who">適合誰：有穩定出貨需求、想建立長期供應關係的品牌與製造商</p><p><strong>提供什麼：</strong>穩定材料供應討論、規格定製、長期合作規劃。</p><p><strong>下一步：</strong>填表單註明「長期材料合作」與預估用量、產品線，我們討論供應與合作條件。</p></div>
 <div class="card coop"><h3>不確定選哪一種？</h3><p>沒關係。直接填表單，在訊息欄寫下你的情況，我們幫你對照最適合的合作方式，再回覆你。</p><p><strong>下一步：</strong>往下填寫合作洽談表單。</p></div>
@@ -630,7 +631,7 @@ section{padding:52px 0}
 </section>
 <section class="sec-alt">
 <div class="wrap reveal">
-<p class="kicker">特效使用表</p>
+<p class="kicker">本頁特效一覽</p>
 <h2>本頁使用的特效一覽</h2>
 <div class="fx-table-wrap">
 <table>
@@ -655,7 +656,7 @@ section{padding:52px 0}
 <tr><td>18</td><td>頁籤淡入切換</td><td>對標與矩陣切換時內容淡入</td></tr>
 <tr><td>19</td><td>平滑捲動</td><td>點導覽錨點平滑捲到對應段落</td></tr>
 <tr><td>20</td><td>鍵盤燈箱操作</td><td>燈箱可用左右鍵切換、Esc 關閉</td></tr>
-<tr><td>㉑</td><td>進場淡入＋懸浮互動（每頁必用）</td><td>全頁各區塊進場淡入，卡片與按鈕懸浮互動</td></tr>
+<tr><td>21</td><td>進場淡入＋懸浮互動（每頁必用）</td><td>全頁各區塊進場淡入，卡片與按鈕懸浮互動</td></tr>
 <tr><td>22</td><td>漸層按鈕</td><td>招商行動按鈕橘紅漸層</td></tr>
 </table>
 </div>
